@@ -1,0 +1,19 @@
+held_out_r,calibration_translator_c,training_translators,train_stories,train_human_texts,calibration_texts,status,threshold_tau,AUROC,AUROC_lo,AUROC_hi,FA,FA_lo,FA_hi,machine_recall,n_human_test,n_MT_test,human_blocks,machine_blocks,seconds
+Zhang,Mair,Minford+Giles,0,0,8,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Zhang,Minford,Mair+Giles,3,4,5,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Zhang,Giles,Mair+Minford,5,8,3,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Mair,Zhang,Minford+Giles,0,0,27,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Mair,Minford,Zhang+Giles,12,18,15,fitted,0.7840442305793802,0.9688430059523809,0.9060639880952381,0.9992559523809523,0.125,0.0,0.3125,0.9241071428571429,16,672,77,231,805
+Mair,Giles,Zhang+Minford,15,24,12,fitted,0.5919221292880084,0.9867001488095238,0.9548921130952381,1.0,0.0625,0.0,0.1875,0.9092261904761905,16,672,118,354,1004
+Minford,Zhang,Mair+Giles,3,4,13,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Minford,Mair,Zhang+Giles,12,18,4,fitted,0.7837971504385259,0.9829185446469397,0.9484910836762689,0.9998040368410739,0.037037037037037035,0.0,0.1111111111111111,0.9603174603174603,27,1134,77,231,958
+Minford,Giles,Zhang+Mair,9,10,7,fitted,0.7756384288332987,0.9701156182637665,0.9261863936246653,0.9987597165066301,0.18518518518518517,0.037037037037037035,0.3333333333333333,0.95326278659612,27,1134,54,162,846
+Giles,Zhang,Mair+Minford,5,8,16,not estimable (< 10 training human texts); not fitted,,,,,,,,,,,,,
+Giles,Mair,Zhang+Minford,15,24,6,fitted,0.5034066893218111,0.9838646202282566,0.9621187524596616,0.9962613144431326,0.45454545454545453,0.2727272727272727,0.6818181818181818,0.9945887445887446,22,924,118,354,1090
+Giles,Minford,Zhang+Mair,9,10,12,fitted,0.7992523314224349,0.995228256591893,0.9847009051554506,1.0,0.0,0.0,0.0,0.9112554112554112,22,924,54,162,776
+
+held_out_r,n_estimable_c,max_FA_over_estimable_c,step3_pass_beta_0.05,step3_pass_beta_0.10,step3_pass_beta_0.20,v6_in_sample_calibrated_FA_range (Table 9B)
+Zhang,0,none estimable,cannot be assessed,cannot be assessed,cannot be assessed,0.857-0.971
+Mair,2,0.125,False,False,True,0.625-0.812
+Minford,2,0.18518518518518517,False,False,True,0.111-0.889
+Giles,2,0.45454545454545453,False,False,False,1.000-1.000

@@ -1,6 +1,6 @@
-leak check 2026-11-26T21:38:13+08:00
+leak check 2026-11-27T04:34:49+08:00
 reference: 121 copyrighted English translation files (143048 distinct 8-word shingles), 86 Chinese source files (45415 distinct 12-character shingles); held in memory only
-scanned: 2096 text files (.csv, .json, .jsonl, .md, .py, .sh, .tsv, .txt, .yaml, .yml) under the repository, .git excluded
+scanned: 2111 text files (.csv, .json, .jsonl, .md, .py, .sh, .tsv, .txt, .yaml, .yml) under the repository, .git excluded
 rule: zero 8-word / 12-character hits and zero secret patterns in every file; for translation texts under data/machine_translations/, data/giles_1916/ zero Chinese hits, zero secrets and no English run of 20+ words
 
 incidental English overlap in translation texts (reported, not counted as hits):

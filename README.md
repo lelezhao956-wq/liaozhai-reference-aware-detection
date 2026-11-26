@@ -17,13 +17,14 @@ from those files **without calling any model or API**.
 | `code/scripts/` | All analysis and generation code (Python, shell). `code/run_v6.sh`, `code/config/` (generation settings), `code/repro/environment*.txt` (package versions) |
 | `code/reproduce_tables_figures.sh` | Rebuilds every table and figure from `results/` and checks the tables against `paper/tables/` |
 | `code/check_no_copyrighted_text.py` | Leak check run before publication (see *Copyrighted texts*) |
-| `plans/` | Preregistration and amendments, exploratory plans v2–v6e, analysis-plan addendum, case-study plan, deviations, methods notes, lab notebook; `plans/COMMITS.csv` gives the commit hash and date of every version of each plan in the original (private) project history |
+| `plans/` | Preregistration and amendments, exploratory plans v2–v7, analysis-plan addendum, case-study plan, deviations, methods notes, lab notebook; `plans/COMMITS.csv` gives the commit hash and date of every version of each plan in the original (private) project history |
 | `data/machine_translations/` | 1,806 machine translations: `outputs_v1.0/` (strategies S1–S3) and `outputs_v2.0/` (S4, S5, SPAR, SPAR_q50, SPAR_q90), from GPT-5.5 and DeepSeek-V4-Pro, three runs each. One folder per `model_strategy_run`, one `.txt` file per story. Each version folder has `MANIFEST.csv` (model, strategy, run, story, word and paragraph counts, SHA-256, revision metadata) and `VERSION.txt` |
 | `data/giles_1916/` | The 22 cleaned Giles (1916, 3rd ed.) story texts used as human references (public domain) |
 | `data/manifest/` | `MANIFEST_v1.0.csv`, `MANIFEST_v1.1.csv`, `VERSION_v1.0.txt`, `VERSION_v1.1.txt`: source, page range and SHA-256 of every corpus file (no text); `fixes_log_giles.csv`: the corrections applied to the Giles texts |
 | `prompts/` | Prompt templates for S1–S3 (`prompts/`) and S4, S5, SPAR (`prompts/stage2/`), each with `MANIFEST.csv` (SHA-256, freeze date) |
 | `logs/generation_log_redacted.jsonl` | One record per API call (3,609): model, strategy, story, run, step, timestamps, token counts, finish reason, prompt hash, output path and SHA-256. Prompts and responses are removed |
 | `results/results_v2` … `results_v6` | Metrics, scores, predictions, bootstrap CIs and audit files of every analysis round (CSV/JSON, with summaries and diagnostic figures). Model caches and text copies are not included |
+| `results/results_v7` | Supplementary analyses made in response to review (tag `v1.1-review`); see *Supplementary analyses (v7)* |
 | `qc/` | Quality-control and checkpoint reports, leakage audit (`v5_leakage_audit*`), corpus OCR QC, and `leak_check_report.txt` |
 | `paper/` | Formatted tables (`tables/*.csv`), figures (`figures/`), the original reproducibility map (`REPRODUCIBILITY.md`, paths relative to the private project), and `paper1_supplement.py` |
 
@@ -52,6 +53,27 @@ Paths below are repository paths. Scripts are in `code/scripts/`. The scripts we
 | Fig. 4 (screening workflow) | `paper/figures/fig4_screening_workflow.*` | `paper1_fig4.py` (no data input) |
 
 All formatted tables: `paper/tables/` (Tables 5–10, S1–S4), written by `paper1_tables.py`.
+
+## Supplementary analyses (v7)
+
+Exploratory analyses added after submission in response to review, under the plan `plans/EXPLORATORY_PLAN_v7.md`
+(committed before any v7 run; see `plans/COMMITS.csv`). They reuse the saved scores and corpus, call no paid API and
+generate no new machine translations. Code: `code/scripts/explore_v7.py` (stages `a`, `b`, `c`, `final`; all FT-RoBERTa
+fits on CPU). Summary of every result, including unfavourable ones (in Chinese): `results/results_v7/SUMMARY.md`.
+
+| Item | Result file(s) in `results/results_v7/` |
+|---|---|
+| A1 translator pairs on shared stories | `A1_shared_story_pairs.csv` |
+| A2 editorial triage under a review budget | `A2_triage.csv`, `A2_story_level_triage.csv` |
+| A3 simple baselines (word count, sentence length, type–token ratio) | `A3_simple_baselines.csv` |
+| A4 results after removing duplicate machine translations | `A4_dedup.csv` |
+| A5 FT-RoBERTa fits across seeds and runs; MPS vs CPU determinism | `A5_ft_fits.csv`, `A5_reproducibility_note.md` |
+| A6 Algorithm 1 Step 1 per training translator | `A6_step1_per_translator.csv` |
+| B1 Hybrid on typography-normalised text | `B1_hybrid_normalised_loto.csv`, `B1_giles_sentence_counts.csv` |
+| C1 FT-RoBERTa and Hybrid trained on S1–S3 only (with a CPU S1–S5 control) | `C1_train_S1_S3.csv` |
+| C2 nested out-of-sample threshold calibration (6 of 12 combinations not estimable) | `C2_nested_calibration.csv` |
+
+These analyses need the human reference texts, so like the other full analyses they run only on a rebuilt local corpus.
 
 ## Reproducing
 
@@ -125,4 +147,4 @@ The corpus and the shingle sets were held in memory only and are not part of the
 
 Zhao, J., & Li, C. How Human References Shape the Detection of Machine-translated Literature: Cross-translator
 Generalisation and Threshold Calibration. Under review at *Expert Systems with Applications*. Code and data:
-https://github.com/lelezhao956-wq/liaozhai-reference-aware-detection (tag `v1.0-submission`).
+https://github.com/lelezhao956-wq/liaozhai-reference-aware-detection (tag `v1.0-submission`; supplementary analyses: tag `v1.1-review`).

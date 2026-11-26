@@ -1,0 +1,49 @@
+held_out,score,training_translator,n_human,n_machine,AUROC_prespecified_direction,step1_outcome_for_this_fold
+Zhang,LogLik,Mair,8,240,0.7875,reject (mixed)
+Zhang,LogLik,Minford,5,150,0.45066666666666666,reject (mixed)
+Zhang,LogLik,Giles,3,90,0.4222222222222222,reject (mixed)
+Zhang,LogRank,Mair,8,240,0.8067708333333333,reject (mixed)
+Zhang,LogRank,Minford,5,150,0.46,reject (mixed)
+Zhang,LogRank,Giles,3,90,0.4185185185185185,reject (mixed)
+Zhang,Fast-DetectGPT,Mair,8,240,0.5401041666666667,reject (mixed)
+Zhang,Fast-DetectGPT,Minford,5,150,0.48933333333333334,reject (mixed)
+Zhang,Fast-DetectGPT,Giles,3,90,0.2,reject (mixed)
+Zhang,Binoculars,Mair,8,240,0.4875,reverse
+Zhang,Binoculars,Minford,5,150,0.492,reverse
+Zhang,Binoculars,Giles,3,90,0.2962962962962963,reverse
+Mair,LogLik,Zhang,27,810,0.1497485139460448,reverse
+Mair,LogLik,Minford,15,450,0.19644444444444445,reverse
+Mair,LogLik,Giles,12,360,0.4527777777777778,reverse
+Mair,LogRank,Zhang,27,810,0.15496113397347966,reverse
+Mair,LogRank,Minford,15,450,0.21703703703703703,reverse
+Mair,LogRank,Giles,12,360,0.43495370370370373,reverse
+Mair,Fast-DetectGPT,Zhang,27,810,0.3514860539551898,reverse
+Mair,Fast-DetectGPT,Minford,15,450,0.2866666666666667,reverse
+Mair,Fast-DetectGPT,Giles,12,360,0.35625,reverse
+Mair,Binoculars,Zhang,27,810,0.3655692729766804,reverse
+Mair,Binoculars,Minford,15,450,0.27614814814814814,reverse
+Mair,Binoculars,Giles,12,360,0.41412037037037036,reverse
+Minford,LogLik,Zhang,13,390,0.20414201183431951,reject (mixed)
+Minford,LogLik,Mair,4,120,0.91875,reject (mixed)
+Minford,LogLik,Giles,7,210,0.49047619047619045,reject (mixed)
+Minford,LogRank,Zhang,13,390,0.19980276134122288,reject (mixed)
+Minford,LogRank,Mair,4,120,0.875,reject (mixed)
+Minford,LogRank,Giles,7,210,0.4741496598639456,reject (mixed)
+Minford,Fast-DetectGPT,Zhang,13,390,0.29664694280078896,reject (mixed)
+Minford,Fast-DetectGPT,Mair,4,120,0.6166666666666667,reject (mixed)
+Minford,Fast-DetectGPT,Giles,7,210,0.29863945578231293,reject (mixed)
+Minford,Binoculars,Zhang,13,390,0.32051282051282054,reverse
+Minford,Binoculars,Mair,4,120,0.4979166666666667,reverse
+Minford,Binoculars,Giles,7,210,0.34965986394557824,reverse
+Giles,LogLik,Zhang,16,480,0.202734375,reject (mixed)
+Giles,LogLik,Mair,6,180,0.8481481481481481,reject (mixed)
+Giles,LogLik,Minford,12,360,0.31666666666666665,reject (mixed)
+Giles,LogRank,Zhang,16,480,0.20260416666666667,reject (mixed)
+Giles,LogRank,Mair,6,180,0.8472222222222222,reject (mixed)
+Giles,LogRank,Minford,12,360,0.3453703703703704,reject (mixed)
+Giles,Fast-DetectGPT,Zhang,16,480,0.42135416666666664,reject (mixed)
+Giles,Fast-DetectGPT,Mair,6,180,0.7342592592592593,reject (mixed)
+Giles,Fast-DetectGPT,Minford,12,360,0.41875,reject (mixed)
+Giles,Binoculars,Zhang,16,480,0.4356770833333333,reject (mixed)
+Giles,Binoculars,Mair,6,180,0.6675925925925926,reject (mixed)
+Giles,Binoculars,Minford,12,360,0.3972222222222222,reject (mixed)
