@@ -1,0 +1,4 @@
+corpus,n_files,space_before_punct,space_after_open_quote,space_before_close_quote,space_before_colon_semicolon_q_excl,all_colon_semicolon_q_excl
+giles,22,640,395,256,643,668
+zhang_lcc,43,0,1,0,0,610
+machine_all,1806,0,0,0,0,38203

@@ -1,0 +1,3 @@
+Source story ({n} paragraph(s), P1–P{n}):
+
+{source}

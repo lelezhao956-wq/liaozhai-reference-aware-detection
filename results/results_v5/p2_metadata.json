@@ -1,0 +1,12 @@
+{
+  "model": "openai-community/roberta-base-openai-detector",
+  "revision": "6cba99c003b711c7fe94f8a3aa2be35a792cb6fa",
+  "license": "MIT",
+  "device": "mps",
+  "labels": {
+    "0": "Fake",
+    "1": "Real"
+  },
+  "machine_label": "Fake",
+  "machine_label_id": 0
+}

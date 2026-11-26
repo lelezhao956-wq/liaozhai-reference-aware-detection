@@ -1,0 +1,30 @@
+detector,feature,mean AUROC drop,sd
+ii,mean_dependency_distance,0.1531,0.0666
+ii,clauses_per_sentence,0.0886,0.0557
+ii,cross_paragraph_cohesion_chain_length,0.0549,0.0382
+ii,mean_sentence_length,0.0396,0.0577
+ii,pronoun_noun_ratio,0.0116,0.0195
+ii,sentence_length_sd,0.0083,0.0090
+ii,adjacent_sentence_lexical_overlap,0.0051,0.0099
+ii,adjacent_sentence_semantic_similarity,0.0047,0.0114
+ii,mean_word_length,0.0032,0.0104
+ii,connective_density,0.0018,0.0054
+ii,MTLD,0.0007,0.0032
+ii,low_frequency_word_ratio,0.0004,0.0049
+ii,lexical_density,-0.0000,0.0030
+ii,readability,-0.0014,0.0038
+iii,mean_dependency_distance,0.1326,0.0620
+iii,clauses_per_sentence,0.0744,0.0462
+iii,cross_paragraph_cohesion_chain_length,0.0479,0.0337
+iii,mean_sentence_length,0.0326,0.0517
+iii,pronoun_noun_ratio,0.0083,0.0235
+iii,sentence_length_sd,0.0074,0.0114
+iii,mean_word_length,0.0043,0.0085
+iii,adjacent_sentence_semantic_similarity,0.0042,0.0108
+iii,embedding (768-d block),0.0040,0.0055
+iii,adjacent_sentence_lexical_overlap,0.0029,0.0104
+iii,low_frequency_word_ratio,0.0015,0.0054
+iii,readability,0.0013,0.0050
+iii,MTLD,0.0006,0.0018
+iii,lexical_density,0.0005,0.0022
+iii,connective_density,0.0003,0.0036

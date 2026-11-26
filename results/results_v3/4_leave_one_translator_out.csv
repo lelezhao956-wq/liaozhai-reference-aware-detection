@@ -1,0 +1,10 @@
+group,detector,AUROC,CI_lo,CI_hi,train_stories,train_human_texts,train_MT_texts,test_stories,test_human_texts,test_MT_texts
+test Giles,i,0.5372,0.4310,0.6471,21,21,630,22,22,924
+test Giles,ii,0.3124,0.1761,0.4660,21,21,630,22,22,924
+test Giles,iii,0.2866,0.1547,0.4369,21,21,630,22,22,924
+test Mair,i,0.9152,0.7072,0.9989,35,54,1050,8,8,336
+test Mair,ii,0.9148,0.7693,1.0000,35,54,1050,8,8,336
+test Mair,iii,0.9230,0.7742,1.0000,35,54,1050,8,8,336
+test Zhang (low power; reported separately),i,0.5752,0.5168,0.6378,8,11,240,35,35,1470
+test Zhang (low power; reported separately),ii,0.8985,0.8508,0.9455,8,11,240,35,35,1470
+test Zhang (low power; reported separately),iii,0.8960,0.8464,0.9445,8,11,240,35,35,1470

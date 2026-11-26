@@ -1,0 +1,6 @@
+# source: results_v6/operating_points_v6.csv (5 fits per held-out translator)
+held-out translator,human flagged @0.5,machine flagged @0.5,calibrated threshold,human flagged @calibrated,machine flagged @calibrated
+Zhang,1.000-1.000,1.000-1.000,0.658-0.740,0.857-0.971,0.931-1.000
+Mair,0.062-0.250,1.000-1.000,0.028-0.090,0.625-0.812,1.000-1.000
+Minford,0.000-1.000,0.994-1.000,0.108-0.743,0.111-0.889,1.000-1.000
+Giles,0.864-1.000,0.994-1.000,0.032-0.228,1.000-1.000,1.000-1.000

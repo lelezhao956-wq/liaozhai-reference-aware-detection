@@ -1,0 +1,10 @@
+Below is an English draft translation of the story above. Compare its English style with the example translations (word choice, sentence length and structure, cohesion and tone).
+Output exactly in this format and nothing else:
+SCORE: <an integer from 0 to 10: 0 = the style is indistinguishable from the examples; 5 = clearly noticeable differences; 10 = a completely different style>
+TARGETS: <labels of the paragraphs that most need stylistic revision, at most {nmax}, for example P2, P5>
+PROBLEMS:
+1. <paragraph label>: <a specific style problem and how to move toward the style of the examples>
+List at most 6 problems, at most 150 words in total. Do not rewrite the translation.
+
+Draft translation:
+{draft}

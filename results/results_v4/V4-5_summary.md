@@ -1,0 +1,17 @@
+# V4-5 OCR 敏感性分析（排除 v1.1 新增的 8 篇 OCR 篇目，Mair 只用 v1.0 的 8 篇）
+
+- V4-1 Mair (v1.0 8 only) / (i)：AUROC 0.8263 [0.6031, 0.9996]
+- V4-1 Mair (v1.0 8 only) / (ii)：AUROC 0.9922 [0.9740, 1.0000]
+- V4-1 Mair (v1.0 8 only) / (iii)：AUROC 0.9940 [0.9792, 1.0000]
+- V4-3 test Zhang (Mair = v1.0 8 only) / (i)：AUROC 0.5748 [0.5133, 0.6404]
+- V4-3 test Zhang (Mair = v1.0 8 only) / (ii)：AUROC 0.8858 [0.8347, 0.9377]
+- V4-3 test Zhang (Mair = v1.0 8 only) / (iii)：AUROC 0.8804 [0.8275, 0.9344]
+- V4-3 test Mair (Mair = v1.0 8 only) / (i)：AUROC 0.9275 [0.7188, 1.0000]
+- V4-3 test Mair (Mair = v1.0 8 only) / (ii)：AUROC 0.9554 [0.8609, 1.0000]
+- V4-3 test Mair (Mair = v1.0 8 only) / (iii)：AUROC 0.9743 [0.8936, 1.0000]
+- V4-3 test Minford (Mair = v1.0 8 only) / (i)：AUROC 0.9836 [0.9607, 0.9984]
+- V4-3 test Minford (Mair = v1.0 8 only) / (ii)：AUROC 0.9724 [0.9463, 0.9944]
+- V4-3 test Minford (Mair = v1.0 8 only) / (iii)：AUROC 0.9741 [0.9482, 0.9951]
+- V4-3 test Giles (Mair = v1.0 8 only) / (i)：AUROC 0.6805 [0.5647, 0.7942]
+- V4-3 test Giles (Mair = v1.0 8 only) / (ii)：AUROC 0.5185 [0.3450, 0.6872]
+- V4-3 test Giles (Mair = v1.0 8 only) / (iii)：AUROC 0.5022 [0.3295, 0.6731]

@@ -1,0 +1,3 @@
+# v5 Plan Addendum 2 — staged implementation scope
+
+Date: 2026-11-24. Committed before any v5 text scoring. To keep implementation tractable, v5 consists of Z1+Z2 (Qwen2.5-1.5B base), P2 (openai-community/roberta-base-openai-detector, MIT, revision 6cba99c003b711c7fe94f8a3aa2be35a792cb6fa), F1 (RoBERTa-base fine-tuning), and the (iii) hybrid baseline. Z3 Binoculars and P1 (Hello-SimpleAI/chatgpt-detector-roberta) are omitted from this version. The original plan's fourth-part decision rules are retained, with “zero-shot method” interpreted as Z1 or Z2 only. This scope reduction is an implementation decision; all retained methods use the committed plan's comment-free v4 corpus, partitions, scoring direction, and seed. No results have been observed for v5.

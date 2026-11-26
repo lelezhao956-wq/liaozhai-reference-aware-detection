@@ -1,0 +1,127 @@
+translator,model,feature,d_z (S1 − human),CI_lo,CI_hi,n_stories
+zhang,gpt-5.5,MTLD,+1.082,+0.831,+1.441,35
+zhang,gpt-5.5,lexical_density,+0.224,-0.102,+0.663,35
+zhang,gpt-5.5,mean_word_length,+1.952,+1.524,+2.663,35
+zhang,gpt-5.5,low_frequency_word_ratio,+0.879,+0.522,+1.379,35
+zhang,gpt-5.5,mean_sentence_length,+0.734,+0.450,+1.086,35
+zhang,gpt-5.5,sentence_length_sd,+0.533,+0.209,+0.927,35
+zhang,gpt-5.5,clauses_per_sentence,+1.496,+1.193,+2.061,35
+zhang,gpt-5.5,mean_dependency_distance,+1.409,+0.899,+2.167,35
+zhang,gpt-5.5,readability,-1.251,-1.791,-0.877,35
+zhang,gpt-5.5,connective_density,+0.070,-0.265,+0.427,35
+zhang,gpt-5.5,pronoun_noun_ratio,+0.678,+0.428,+1.145,35
+zhang,gpt-5.5,adjacent_sentence_lexical_overlap,-0.573,-0.976,-0.366,35
+zhang,gpt-5.5,adjacent_sentence_semantic_similarity,-0.240,-0.618,+0.080,35
+zhang,gpt-5.5,cross_paragraph_cohesion_chain_length,-1.957,-2.624,-1.549,34
+zhang,deepseek-v4-pro,MTLD,+0.338,+0.022,+0.701,35
+zhang,deepseek-v4-pro,lexical_density,+0.198,-0.128,+0.540,35
+zhang,deepseek-v4-pro,mean_word_length,+1.107,+0.773,+1.588,35
+zhang,deepseek-v4-pro,low_frequency_word_ratio,+0.886,+0.597,+1.275,35
+zhang,deepseek-v4-pro,mean_sentence_length,+0.319,+0.004,+0.653,35
+zhang,deepseek-v4-pro,sentence_length_sd,+0.243,-0.092,+0.567,35
+zhang,deepseek-v4-pro,clauses_per_sentence,+0.861,+0.589,+1.224,35
+zhang,deepseek-v4-pro,mean_dependency_distance,+1.151,+0.918,+1.481,35
+zhang,deepseek-v4-pro,readability,-0.445,-0.826,-0.123,35
+zhang,deepseek-v4-pro,connective_density,+0.189,-0.138,+0.557,35
+zhang,deepseek-v4-pro,pronoun_noun_ratio,+0.560,+0.241,+0.953,35
+zhang,deepseek-v4-pro,adjacent_sentence_lexical_overlap,-0.513,-0.825,-0.293,35
+zhang,deepseek-v4-pro,adjacent_sentence_semantic_similarity,-0.150,-0.471,+0.192,35
+zhang,deepseek-v4-pro,cross_paragraph_cohesion_chain_length,-2.057,-2.724,-1.662,34
+zhang,both models (avg),MTLD,+0.710,+0.443,+1.049,35
+zhang,both models (avg),lexical_density,+0.221,-0.105,+0.619,35
+zhang,both models (avg),mean_word_length,+1.551,+1.188,+2.114,35
+zhang,both models (avg),low_frequency_word_ratio,+0.938,+0.638,+1.365,35
+zhang,both models (avg),mean_sentence_length,+0.519,+0.219,+0.860,35
+zhang,both models (avg),sentence_length_sd,+0.400,+0.074,+0.757,35
+zhang,both models (avg),clauses_per_sentence,+1.196,+0.923,+1.640,35
+zhang,both models (avg),mean_dependency_distance,+1.340,+0.965,+1.842,35
+zhang,both models (avg),readability,-0.856,-1.310,-0.531,35
+zhang,both models (avg),connective_density,+0.135,-0.203,+0.485,35
+zhang,both models (avg),pronoun_noun_ratio,+0.655,+0.363,+1.071,35
+zhang,both models (avg),adjacent_sentence_lexical_overlap,-0.557,-0.890,-0.390,35
+zhang,both models (avg),adjacent_sentence_semantic_similarity,-0.199,-0.533,+0.129,35
+zhang,both models (avg),cross_paragraph_cohesion_chain_length,-2.018,-2.692,-1.620,34
+mair,gpt-5.5,MTLD,+0.269,-0.746,+0.969,8
+mair,gpt-5.5,lexical_density,+0.397,-0.298,+1.638,8
+mair,gpt-5.5,mean_word_length,+0.253,-0.429,+1.472,8
+mair,gpt-5.5,low_frequency_word_ratio,-1.389,-3.179,-1.080,8
+mair,gpt-5.5,mean_sentence_length,+1.372,+0.927,+2.815,8
+mair,gpt-5.5,sentence_length_sd,+0.578,-0.072,+1.677,8
+mair,gpt-5.5,clauses_per_sentence,+2.080,+1.554,+3.966,8
+mair,gpt-5.5,mean_dependency_distance,+3.774,+3.021,+7.230,8
+mair,gpt-5.5,readability,-0.719,-2.340,-0.059,8
+mair,gpt-5.5,connective_density,+2.089,+1.378,+5.015,8
+mair,gpt-5.5,pronoun_noun_ratio,+1.246,+0.743,+2.959,8
+mair,gpt-5.5,adjacent_sentence_lexical_overlap,+0.317,-0.344,+2.389,8
+mair,gpt-5.5,adjacent_sentence_semantic_similarity,+0.094,-0.512,+2.344,8
+mair,gpt-5.5,cross_paragraph_cohesion_chain_length,-1.306,-2.659,-0.847,8
+mair,deepseek-v4-pro,MTLD,-0.749,-2.804,-0.081,8
+mair,deepseek-v4-pro,lexical_density,+0.568,-0.131,+2.354,8
+mair,deepseek-v4-pro,mean_word_length,-0.529,-2.070,+0.156,8
+mair,deepseek-v4-pro,low_frequency_word_ratio,-1.328,-4.537,-1.091,8
+mair,deepseek-v4-pro,mean_sentence_length,+0.998,+0.667,+1.817,8
+mair,deepseek-v4-pro,sentence_length_sd,+0.360,-0.387,+1.138,8
+mair,deepseek-v4-pro,clauses_per_sentence,+2.086,+1.633,+4.954,8
+mair,deepseek-v4-pro,mean_dependency_distance,+6.299,+5.053,+12.786,8
+mair,deepseek-v4-pro,readability,-0.037,-0.672,+1.318,8
+mair,deepseek-v4-pro,connective_density,+1.723,+1.215,+4.039,8
+mair,deepseek-v4-pro,pronoun_noun_ratio,+0.762,+0.246,+1.858,8
+mair,deepseek-v4-pro,adjacent_sentence_lexical_overlap,+0.392,-0.285,+1.696,8
+mair,deepseek-v4-pro,adjacent_sentence_semantic_similarity,+0.123,-0.471,+1.877,8
+mair,deepseek-v4-pro,cross_paragraph_cohesion_chain_length,-1.297,-2.674,-0.848,8
+mair,both models (avg),MTLD,-0.207,-2.123,+0.447,8
+mair,both models (avg),lexical_density,+0.499,-0.187,+2.133,8
+mair,both models (avg),mean_word_length,-0.082,-0.798,+1.014,8
+mair,both models (avg),low_frequency_word_ratio,-1.422,-5.050,-1.189,8
+mair,both models (avg),mean_sentence_length,+1.183,+0.825,+2.177,8
+mair,both models (avg),sentence_length_sd,+0.466,-0.217,+1.400,8
+mair,both models (avg),clauses_per_sentence,+2.149,+1.652,+4.263,8
+mair,both models (avg),mean_dependency_distance,+5.704,+4.487,+11.271,8
+mair,both models (avg),readability,-0.345,-1.173,+0.428,8
+mair,both models (avg),connective_density,+1.973,+1.345,+5.698,8
+mair,both models (avg),pronoun_noun_ratio,+1.204,+0.659,+2.769,8
+mair,both models (avg),adjacent_sentence_lexical_overlap,+0.362,-0.312,+2.266,8
+mair,both models (avg),adjacent_sentence_semantic_similarity,+0.108,-0.485,+2.450,8
+mair,both models (avg),cross_paragraph_cohesion_chain_length,-1.302,-2.668,-0.849,8
+giles,gpt-5.5,MTLD,-0.053,-0.478,+0.412,22
+giles,gpt-5.5,lexical_density,+2.440,+1.820,+3.945,22
+giles,gpt-5.5,mean_word_length,+1.290,+0.765,+2.378,22
+giles,gpt-5.5,low_frequency_word_ratio,+0.071,-0.349,+0.531,22
+giles,gpt-5.5,mean_sentence_length,-2.300,-3.100,-1.901,22
+giles,gpt-5.5,sentence_length_sd,-2.473,-3.456,-1.978,22
+giles,gpt-5.5,clauses_per_sentence,-2.028,-2.923,-1.581,22
+giles,gpt-5.5,mean_dependency_distance,-3.142,-4.764,-2.406,22
+giles,gpt-5.5,readability,+2.286,+1.875,+3.176,22
+giles,gpt-5.5,connective_density,-0.201,-0.632,+0.246,22
+giles,gpt-5.5,pronoun_noun_ratio,-0.199,-0.811,+0.196,22
+giles,gpt-5.5,adjacent_sentence_lexical_overlap,-0.617,-1.169,-0.213,22
+giles,gpt-5.5,adjacent_sentence_semantic_similarity,-1.334,-2.060,-0.907,22
+giles,gpt-5.5,cross_paragraph_cohesion_chain_length,+1.127,+0.751,+2.068,14
+giles,deepseek-v4-pro,MTLD,-0.511,-1.059,-0.107,22
+giles,deepseek-v4-pro,lexical_density,+2.228,+1.634,+3.479,22
+giles,deepseek-v4-pro,mean_word_length,+0.682,+0.307,+1.204,22
+giles,deepseek-v4-pro,low_frequency_word_ratio,-0.086,-0.466,+0.412,22
+giles,deepseek-v4-pro,mean_sentence_length,-2.366,-3.217,-1.946,22
+giles,deepseek-v4-pro,sentence_length_sd,-2.570,-3.619,-2.060,22
+giles,deepseek-v4-pro,clauses_per_sentence,-2.125,-2.981,-1.704,22
+giles,deepseek-v4-pro,mean_dependency_distance,-3.523,-5.335,-2.739,22
+giles,deepseek-v4-pro,readability,+2.613,+2.071,+3.827,22
+giles,deepseek-v4-pro,connective_density,-0.095,-0.493,+0.386,22
+giles,deepseek-v4-pro,pronoun_noun_ratio,-0.483,-0.966,-0.087,22
+giles,deepseek-v4-pro,adjacent_sentence_lexical_overlap,-0.387,-1.170,+0.036,22
+giles,deepseek-v4-pro,adjacent_sentence_semantic_similarity,-1.098,-2.043,-0.610,22
+giles,deepseek-v4-pro,cross_paragraph_cohesion_chain_length,+1.088,+0.736,+2.154,14
+giles,both models (avg),MTLD,-0.325,-0.811,+0.085,22
+giles,both models (avg),lexical_density,+2.466,+1.827,+3.987,22
+giles,both models (avg),mean_word_length,+1.009,+0.578,+1.737,22
+giles,both models (avg),low_frequency_word_ratio,-0.006,-0.398,+0.500,22
+giles,both models (avg),mean_sentence_length,-2.337,-3.158,-1.927,22
+giles,both models (avg),sentence_length_sd,-2.539,-3.571,-2.036,22
+giles,both models (avg),clauses_per_sentence,-2.085,-2.954,-1.658,22
+giles,both models (avg),mean_dependency_distance,-3.393,-5.173,-2.608,22
+giles,both models (avg),readability,+2.495,+2.007,+3.610,22
+giles,both models (avg),connective_density,-0.154,-0.574,+0.299,22
+giles,both models (avg),pronoun_noun_ratio,-0.352,-0.890,+0.057,22
+giles,both models (avg),adjacent_sentence_lexical_overlap,-0.496,-1.181,-0.066,22
+giles,both models (avg),adjacent_sentence_semantic_similarity,-1.230,-2.053,-0.772,22
+giles,both models (avg),cross_paragraph_cohesion_chain_length,+1.113,+0.745,+2.136,14

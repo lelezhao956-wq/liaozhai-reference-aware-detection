@@ -1,0 +1,7 @@
+model,metric,"Spearman rho (vs P(machine), detector iii)",CI_lo,CI_hi,n_texts
+gpt-5.5,COMET-Kiwi,+0.308,+0.024,+0.542,630
+gpt-5.5,COMET-ref,+0.254,-0.052,+0.497,612
+deepseek-v4-pro,COMET-Kiwi,+0.344,+0.073,+0.557,840
+deepseek-v4-pro,COMET-ref,+0.338,+0.008,+0.588,816
+both models,COMET-Kiwi,+0.323,+0.078,+0.522,1470
+both models,COMET-ref,+0.295,-0.011,+0.531,1428

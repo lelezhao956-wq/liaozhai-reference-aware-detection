@@ -1,0 +1,99 @@
+story,pair,embedding distance (1 − cos)
+画壁,Zhang–Mair,0.0691
+画壁,Zhang–Minford,0.1038
+画壁,Zhang–Giles,0.1622
+画壁,Zhang–machine S1,0.0486
+画壁,Zhang–machine S4,0.0457
+画壁,Mair–Minford,0.0805
+画壁,Mair–Giles,0.1327
+画壁,Mair–machine S1,0.0604
+画壁,Mair–machine S4,0.0634
+画壁,Minford–Giles,0.1615
+画壁,Minford–machine S1,0.1102
+画壁,Minford–machine S4,0.1173
+画壁,Giles–machine S1,0.1373
+画壁,Giles–machine S4,0.1386
+劳山道士,Zhang–Mair,0.1457
+劳山道士,Zhang–Minford,0.1375
+劳山道士,Zhang–Giles,0.0433
+劳山道士,Zhang–machine S1,0.0514
+劳山道士,Zhang–machine S4,0.0350
+劳山道士,Mair–Minford,0.1352
+劳山道士,Mair–Giles,0.1691
+劳山道士,Mair–machine S1,0.1630
+劳山道士,Mair–machine S4,0.1572
+劳山道士,Minford–Giles,0.1458
+劳山道士,Minford–machine S1,0.1388
+劳山道士,Minford–machine S4,0.1289
+劳山道士,Giles–machine S1,0.0689
+劳山道士,Giles–machine S4,0.0582
+娇娜,Zhang–Mair,0.1389
+娇娜,Zhang–Minford,0.2143
+娇娜,Zhang–Giles,0.1853
+娇娜,Zhang–machine S1,0.1110
+娇娜,Zhang–machine S4,0.1141
+娇娜,Mair–Minford,0.1230
+娇娜,Mair–Giles,0.1538
+娇娜,Mair–machine S1,0.1109
+娇娜,Mair–machine S4,0.1181
+娇娜,Minford–Giles,0.2415
+娇娜,Minford–machine S1,0.1059
+娇娜,Minford–machine S4,0.1097
+娇娜,Giles–machine S1,0.1557
+娇娜,Giles–machine S4,0.1621
+妖术,Zhang–Mair,0.0842
+妖术,Zhang–Minford,0.1122
+妖术,Zhang–Giles,0.1223
+妖术,Zhang–machine S1,0.1556
+妖术,Zhang–machine S4,0.1320
+妖术,Mair–Minford,0.1082
+妖术,Mair–Giles,0.0979
+妖术,Mair–machine S1,0.1131
+妖术,Mair–machine S4,0.1079
+妖术,Minford–Giles,0.1513
+妖术,Minford–machine S1,0.1926
+妖术,Minford–machine S4,0.1595
+妖术,Giles–machine S1,0.1326
+妖术,Giles–machine S4,0.1190
+画皮,Zhang–Mair,0.1807
+画皮,Zhang–Minford,0.1019
+画皮,Zhang–Giles,0.0631
+画皮,Zhang–machine S1,0.0620
+画皮,Zhang–machine S4,0.0491
+画皮,Mair–Minford,0.0788
+画皮,Mair–Giles,0.2080
+画皮,Mair–machine S1,0.2044
+画皮,Mair–machine S4,0.2097
+画皮,Minford–Giles,0.1133
+画皮,Minford–machine S1,0.1327
+画皮,Minford–machine S4,0.1311
+画皮,Giles–machine S1,0.0744
+画皮,Giles–machine S4,0.0655
+婴宁,Zhang–Mair,0.1739
+婴宁,Zhang–Minford,0.0713
+婴宁,Zhang–Giles,0.0350
+婴宁,Zhang–machine S1,0.0537
+婴宁,Zhang–machine S4,0.0417
+婴宁,Mair–Minford,0.0689
+婴宁,Mair–Giles,0.1480
+婴宁,Mair–machine S1,0.1692
+婴宁,Mair–machine S4,0.1761
+婴宁,Minford–Giles,0.0677
+婴宁,Minford–machine S1,0.1108
+婴宁,Minford–machine S4,0.1039
+婴宁,Giles–machine S1,0.0650
+婴宁,Giles–machine S4,0.0604
+聂小倩,Zhang–Mair,0.1526
+聂小倩,Zhang–Minford,0.1145
+聂小倩,Zhang–Giles,0.0915
+聂小倩,Zhang–machine S1,0.0408
+聂小倩,Zhang–machine S4,0.0415
+聂小倩,Mair–Minford,0.0434
+聂小倩,Mair–Giles,0.1638
+聂小倩,Mair–machine S1,0.1325
+聂小倩,Mair–machine S4,0.1320
+聂小倩,Minford–Giles,0.1317
+聂小倩,Minford–machine S1,0.0988
+聂小倩,Minford–machine S4,0.0971
+聂小倩,Giles–machine S1,0.0740
+聂小倩,Giles–machine S4,0.0767

@@ -1,0 +1,6 @@
+Below is a faithful English draft translation of the story above. A style review comparing it with published human translations of these stories found the following problems:
+{problems}
+Revise paragraphs {targets} so that they move toward that target style, addressing these problems. Make moderate changes and do not overcorrect; change only what is needed for this. You must make these stylistic changes: returning a paragraph unchanged is not acceptable. Keep the meaning of the source exactly. Leave every other paragraph unchanged and do not output it. Output only the revised paragraphs.
+
+Draft translation:
+{draft}

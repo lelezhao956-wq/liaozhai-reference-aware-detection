@@ -1,0 +1,3 @@
+Examples of the target English style. Each example gives a Classical Chinese passage from another story and its published English translation:
+
+{examples}

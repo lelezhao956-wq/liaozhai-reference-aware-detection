@@ -1,0 +1,17 @@
+held_out,score,per_training_translator_AUROC,rule_outcome,test_AUROC_used_direction,lo,hi,test_AUROC_prespecified,n_human_test,n_machine_test
+Zhang,LogLik,Mair 0.787; Minford 0.451; Giles 0.422,reject (mixed),0.1378,0.0778,0.1949,0.1378,35,1470
+Zhang,LogRank,Mair 0.807; Minford 0.460; Giles 0.419,reject (mixed),0.1427,0.0864,0.1952,0.1427,35,1470
+Zhang,Fast-DetectGPT,Mair 0.540; Minford 0.489; Giles 0.200,reject (mixed),0.3271,0.249,0.4006,0.3271,35,1470
+Zhang,Binoculars,Mair 0.487; Minford 0.492; Giles 0.296,reverse,0.6517,0.577,0.7302,0.3483,35,1470
+Mair,LogLik,Zhang 0.150; Minford 0.196; Giles 0.453,reverse,0.1697,0.0948,0.2214,0.8303,16,672
+Mair,LogRank,Zhang 0.155; Minford 0.217; Giles 0.435,reverse,0.1583,0.0863,0.2046,0.8417,16,672
+Mair,Fast-DetectGPT,Zhang 0.351; Minford 0.287; Giles 0.356,reverse,0.2746,0.1429,0.4168,0.7254,16,672
+Mair,Binoculars,Zhang 0.366; Minford 0.276; Giles 0.414,reverse,0.3175,0.1748,0.4689,0.6825,16,672
+Minford,LogLik,Zhang 0.204; Mair 0.919; Giles 0.490,reject (mixed),0.2586,0.1753,0.3326,0.2586,27,1134
+Minford,LogRank,Zhang 0.200; Mair 0.875; Giles 0.474,reject (mixed),0.2907,0.2072,0.364,0.2907,27,1134
+Minford,Fast-DetectGPT,Zhang 0.297; Mair 0.617; Giles 0.299,reject (mixed),0.3318,0.2324,0.4245,0.3318,27,1134
+Minford,Binoculars,Zhang 0.321; Mair 0.498; Giles 0.350,reverse,0.6661,0.5782,0.7618,0.3339,27,1134
+Giles,LogLik,Zhang 0.203; Mair 0.848; Minford 0.317,reject (mixed),0.5331,0.414,0.6507,0.5331,22,924
+Giles,LogRank,Zhang 0.203; Mair 0.847; Minford 0.345,reject (mixed),0.5179,0.3989,0.6352,0.5179,22,924
+Giles,Fast-DetectGPT,Zhang 0.421; Mair 0.734; Minford 0.419,reject (mixed),0.4029,0.2677,0.5414,0.4029,22,924
+Giles,Binoculars,Zhang 0.436; Mair 0.668; Minford 0.397,reject (mixed),0.4525,0.3208,0.5816,0.4525,22,924

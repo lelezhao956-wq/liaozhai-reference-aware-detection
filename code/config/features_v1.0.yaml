@@ -1,0 +1,31 @@
+# 特征清单与评估模型 v1.0（2026-11-24 冻结，与 PREREGISTRATION.md 一起提交）
+version: v1.0
+frozen: 2026-11-24
+unit: story            # 特征按整篇计算
+group_A_guidance:      # 引导用（SPAR 可以用来引导生成）
+  - MTLD
+  - lexical_density            # 实词 / 总词
+  - mean_word_length
+  - low_frequency_word_ratio
+  - mean_sentence_length
+  - sentence_length_sd
+  - clauses_per_sentence
+  - mean_dependency_distance
+  - readability                # Flesch Reading Ease 等；与句长高度相关，归入 A 组
+group_B_evaluation:    # 只用于评估，不得用于引导
+  - connective_density
+  - pronoun_noun_ratio
+  - adjacent_sentence_lexical_overlap
+  - adjacent_sentence_semantic_similarity
+  - cross_paragraph_cohesion_chain_length
+exclusion_rule: >
+  分析前计算 A、B 两组特征的相关矩阵；B 组中与任一 A 组特征的相关系数绝对值 ≥ 0.7 的特征从 B 组剔除，
+  并记入 repro/DEVIATIONS.md。
+evaluation_models:
+  comet_kiwi:
+    id: Unbabel/wmt22-cometkiwi-da
+    hf_revision: 1ad785194e391eebc6c53e2d0776cada8f83179a     # Hugging Face API, lastModified 2025-04-07（2026-11-24 查询）
+  comet_ref:
+    id: Unbabel/wmt22-comet-da
+    hf_revision: 2760a223ac957f30acfb18c8aa649b01cf1d75f2     # lastModified 2025-02-26
+  library: unbabel-comet==2.2.7                               # PyPI 当前版本（2026-11-24）

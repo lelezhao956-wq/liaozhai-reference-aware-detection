@@ -1,0 +1,5 @@
+held_out,n_seeds,AUROC_mean,AUROC_min,AUROC_max
+Zhang,1,0.0,0.0,0.0
+Mair,1,0.4375,0.4375,0.4375
+Minford,1,0.3125,0.3125,0.3125
+Giles,1,0.25,0.25,0.25

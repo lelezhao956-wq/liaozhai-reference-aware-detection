@@ -1,0 +1,76 @@
+生成时间: 2026-11-23 23:41:01 +0800
+OS: macOS 26.5.1 (arm64), Darwin 25.5.0
+Python: Python 3.9.6 (.venv in spar聊斋/)
+git: git version 2.50.1 (Apple Git-155)
+
+pip freeze（2026-11-24 00:50 更新，新增 NLP 依赖）:
+annotated-doc==0.0.5
+annotated-types==0.7.0
+blis==0.7.11
+catalogue==2.0.10
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.1.8
+cloudpathlib==0.25.0
+confection==0.1.5
+cymem==2.0.16
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl#sha256=86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889
+filelock==3.19.1
+fsspec==2025.10.0
+ftfy==6.3.1
+hf-xet==1.8.0
+huggingface_hub==0.36.2
+idna==3.20
+Jinja2==3.1.6
+joblib==1.5.3
+langcodes==3.5.1
+locate==1.1.1
+markdown-it-py==3.0.0
+MarkupSafe==3.0.4
+mdurl==0.1.2
+mpmath==1.3.0
+msgpack==1.1.2
+murmurhash==1.0.16
+networkx==3.2.1
+nltk==3.9.2
+numpy==1.26.4
+packaging==26.3
+pillow==11.3.0
+preshed==3.0.15
+pydantic==2.13.5
+pydantic_core==2.46.5
+Pygments==2.21.0
+pyphen==0.17.2
+PyYAML==6.0.3
+regex==2026.1.15
+requests==2.32.5
+rich==15.0.0
+safetensors==0.7.0
+scikit-learn==1.6.1
+scipy==1.13.1
+sentence-transformers==5.1.2
+shellingham==1.5.4
+smart_open==7.5.0
+spacy==3.7.5
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.6
+sympy==1.14.0
+textstat==0.7.13
+thinc==8.2.5
+threadpoolctl==3.7.0
+tiktoken==0.14.0
+tokenizers==0.22.2
+torch==2.8.0
+tqdm==4.70.1
+transformers==4.57.6
+typer==0.23.2
+typer-slim==0.23.2
+typing-inspection==0.4.2
+typing_extensions==4.16.0
+urllib3==2.6.3
+wasabi==1.1.3
+wcwidth==0.9.5
+weasel==0.4.3
+wordfreq==3.1.1
+wrapt==2.5.2

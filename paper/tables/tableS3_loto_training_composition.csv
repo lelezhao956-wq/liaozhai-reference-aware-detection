@@ -1,0 +1,5 @@
+held_out,train_story_titles,train_human_texts,train_human_by_translator,train_machine_texts,test_human_texts,test_machine_texts,test_stories,F1_v5_human_blocks,F1_v5_machine_blocks_after_3to1_cap,note
+Zhang,8,16,Giles:3;Mair:8;Minford:5,240,35,1470,35,60,180,"F1 and (iii) LOTO use the same train/test texts; F1 undersamples machine chunks, (iii) uses class weights"
+Mair,27,54,Giles:12;Minford:15;Zhang:27,810,16,672,16,236,708,"F1 and (iii) LOTO use the same train/test texts; F1 undersamples machine chunks, (iii) uses class weights"
+Minford,16,24,Giles:7;Mair:4;Zhang:13,480,27,1134,27,123,369,"F1 and (iii) LOTO use the same train/test texts; F1 undersamples machine chunks, (iii) uses class weights"
+Giles,21,34,Mair:6;Minford:12;Zhang:16,630,22,924,22,162,486,"F1 and (iii) LOTO use the same train/test texts; F1 undersamples machine chunks, (iii) uses class weights"

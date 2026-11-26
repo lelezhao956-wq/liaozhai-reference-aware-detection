@@ -1,0 +1,43 @@
+comparison,feature,effect,CI_lo,CI_hi,n_stories,note
+"Giles − Zhang (paired, filtered)",MTLD,d_z +0.997,+0.455,+2.016,19,
+"Giles − Mair (paired, filtered)",MTLD,mean diff +3.3925,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",MTLD,Cohen's d +0.531,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",lexical_density,d_z -1.876,-2.640,-1.508,19,
+"Giles − Mair (paired, filtered)",lexical_density,mean diff -0.0197,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",lexical_density,Cohen's d -0.262,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",mean_word_length,d_z +0.218,-0.238,+0.741,19,
+"Giles − Mair (paired, filtered)",mean_word_length,mean diff -0.0551,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",mean_word_length,Cohen's d +1.653,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",low_frequency_word_ratio,d_z +0.902,+0.654,+1.341,19,
+"Giles − Mair (paired, filtered)",low_frequency_word_ratio,mean diff -0.0064,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",low_frequency_word_ratio,Cohen's d +2.392,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",mean_sentence_length,d_z +2.717,+2.204,+3.670,19,
+"Giles − Mair (paired, filtered)",mean_sentence_length,mean diff +8.3966,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",mean_sentence_length,Cohen's d +0.160,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",sentence_length_sd,d_z +2.584,+2.047,+3.639,19,
+"Giles − Mair (paired, filtered)",sentence_length_sd,mean diff +4.0544,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",sentence_length_sd,Cohen's d +0.715,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",clauses_per_sentence,d_z +2.587,+2.049,+3.911,19,
+"Giles − Mair (paired, filtered)",clauses_per_sentence,mean diff +1.4696,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",clauses_per_sentence,Cohen's d -0.720,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",mean_dependency_distance,d_z +3.308,+2.644,+4.967,19,
+"Giles − Mair (paired, filtered)",mean_dependency_distance,mean diff +0.6040,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",mean_dependency_distance,Cohen's d -0.052,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",readability,d_z -2.843,-4.458,-2.195,19,
+"Giles − Mair (paired, filtered)",readability,mean diff -5.8654,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",readability,Cohen's d -1.525,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",connective_density,d_z +0.232,-0.204,+0.783,19,
+"Giles − Mair (paired, filtered)",connective_density,mean diff +0.8437,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",connective_density,Cohen's d -1.671,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",pronoun_noun_ratio,d_z +0.860,+0.476,+1.440,19,
+"Giles − Mair (paired, filtered)",pronoun_noun_ratio,mean diff +0.1019,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",pronoun_noun_ratio,Cohen's d -0.633,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",adjacent_sentence_lexical_overlap,d_z +0.202,-0.253,+0.704,19,
+"Giles − Mair (paired, filtered)",adjacent_sentence_lexical_overlap,mean diff +0.0026,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",adjacent_sentence_lexical_overlap,Cohen's d -0.738,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",adjacent_sentence_semantic_similarity,d_z +1.388,+0.821,+2.631,19,
+"Giles − Mair (paired, filtered)",adjacent_sentence_semantic_similarity,mean diff +0.0213,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",adjacent_sentence_semantic_similarity,Cohen's d -0.747,,,8 vs 35,confounded by story content
+"Giles − Zhang (paired, filtered)",cross_paragraph_cohesion_chain_length,d_z -2.267,-5.355,-1.544,12,
+"Giles − Mair (paired, filtered)",cross_paragraph_cohesion_chain_length,mean diff -0.8873,,,3,descriptive only (n=3)
+"Mair − Zhang (unpaired, different stories)",cross_paragraph_cohesion_chain_length,Cohen's d +0.212,,,8 vs 35,confounded by story content

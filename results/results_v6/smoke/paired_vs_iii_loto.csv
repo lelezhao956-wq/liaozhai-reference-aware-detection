@@ -1,0 +1,13 @@
+held_out,method_a,method_b,delta_AUROC,lo,hi,p_two_sided_unadjusted,n_boot,n_stories
+Zhang,F1_raw_seed20261124,iii,-1.0,-1.0,-1.0,9.999000099990002e-05,10000,2
+Zhang,F1_norm_seed20261124,iii,-0.9375,-1.0,-0.9375,9.999000099990002e-05,10000,2
+Zhang,Z3_binoculars,iii,-0.5,-1.0,0.0,0.4978,10000,2
+Mair,F1_raw_seed20261124,iii,-0.5625,-1.0,-0.25,9.999000099990002e-05,10000,2
+Mair,F1_norm_seed20261124,iii,-0.625,-1.0,-0.5,9.999000099990002e-05,10000,2
+Mair,Z3_binoculars,iii,-0.75,-1.0,0.0,0.4978,10000,2
+Minford,F1_raw_seed20261124,iii,-0.6875,-1.0,-0.6875,9.999000099990002e-05,10000,2
+Minford,F1_norm_seed20261124,iii,-0.625,-1.0,-0.5,9.999000099990002e-05,10000,2
+Minford,Z3_binoculars,iii,-0.75,-1.0,-0.75,9.999000099990002e-05,10000,2
+Giles,F1_raw_seed20261124,iii,-0.5,-1.0,0.0,0.4992,10000,2
+Giles,F1_norm_seed20261124,iii,-0.5,-1.0,0.0,0.4992,10000,2
+Giles,Z3_binoculars,iii,-0.4375,-0.75,0.0,0.4992,10000,2

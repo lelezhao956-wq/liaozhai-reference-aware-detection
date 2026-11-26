@@ -1,0 +1,17 @@
+held_out,method,rule,threshold,human_flagged,lo,hi,machine_flagged,lo,hi,n_human,n_machine,n_stories
+Zhang,F1_raw_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Zhang,F1_raw_seed20261124,training-human 95th percentile,0.4710979576650057,1.0,1.0,1.0,0.625,0.25,1.0,2,8,2
+Zhang,F1_norm_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Zhang,F1_norm_seed20261124,training-human 95th percentile,0.4694167149480112,1.0,1.0,1.0,1.0,1.0,1.0,2,8,2
+Mair,F1_raw_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Mair,F1_raw_seed20261124,training-human 95th percentile,0.4732841058122088,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Mair,F1_norm_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Mair,F1_norm_seed20261124,training-human 95th percentile,0.4733205277882165,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Minford,F1_raw_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Minford,F1_raw_seed20261124,training-human 95th percentile,0.4747266670243956,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Minford,F1_norm_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Minford,F1_norm_seed20261124,training-human 95th percentile,0.4731483633729112,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Giles,F1_raw_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Giles,F1_raw_seed20261124,training-human 95th percentile,0.47471020602314373,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Giles,F1_norm_seed20261124,default p_machine>0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,2,8,2
+Giles,F1_norm_seed20261124,training-human 95th percentile,0.47309644764991887,0.5,0.0,1.0,0.0,0.0,0.0,2,8,2

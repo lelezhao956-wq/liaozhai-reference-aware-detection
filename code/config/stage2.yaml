@@ -1,0 +1,53 @@
+# 第二阶段（S4、S5、SPAR）配置：唯一参数来源。第一阶段参数（模型、temperature、max_tokens 规则、价格）沿用 config/stage1.yaml
+stage: stage2_s4_s5_spar
+prompt_version: v1.0                # 2026-11-24 冻结（试跑版 v0.9 / v0.9b）
+base_config: config/stage1.yaml
+draft_source: outputs_v1.0          # S5、SPAR 的初稿 = 同一模型、同一运行编号的 S1 终稿
+runs: [1, 2, 3]
+systems:
+  S4: [S4_translate]                     # 风格示例提示：3 段“原文—人工译文”示例 + S1 指令
+  S5: [S5_diagnose0, S5_revise1, S5_fidelity1, S5_diagnose1, S5_revise2, S5_fidelity2, S5_diagnose2]   # 模型自评诊断（看 S4 同样的示例，打分+问题+目标段落）→ 分数达阈值才改 → 忠实度检查 → 再评分；最多两轮
+  SPAR: [SPAR_revise1, SPAR_fidelity1, SPAR_revise2, SPAR_fidelity2]   # 本地计算诊断（D）→ 达阈值才改 → 忠实度检查 → 重新计算 D；最多两轮
+  # 敏感性分析（只用 DeepSeek，3 次运行）：SPAR_q50、SPAR_q90 与 SPAR 流程相同，只是阈值分位数不同
+sensitivity: {model: deepseek, systems: {SPAR_q50: 0.50, SPAR_q90: 0.90}}
+review_steps: [S5_diagnose0, S5_diagnose1, S5_diagnose2]
+cv:
+  seed: 20261124
+  k: 5
+  folds:                                 # 方案 B 主库 35 篇，以篇为单位，固定种子分折
+    - ['08_长清僧', '12_狐嫁女', '37_张诚', '38_巧娘', '42_道士', '45_李伯言', '46_黄九郎']
+    - ['03_画壁', '09_蛇人', '13_娇娜', '14_妖术', '15_野狗', '43_胡氏', '48_白于玉']
+    - ['04_王六郎', '07_劳山道士', '22_贾儿', '24_董生', '26_婴宁', '27_聂小倩', '41_林四娘']
+    - ['02_尸变', '18_新郎', '19_王兰', '21_画皮', '32_胡四姐', '34_侠女', '35_酒友']
+    - ['16_三生', '17_叶生', '30_海公子', '31_丁前溪', '40_潍水狐', '44_苏仙', '47_连琐']
+  mair_construction: all_main           # Mair 8 篇（敏感性子库）不在折内，其构建集 = 主库全部 35 篇
+  mair_stories: ['01_考城隍', '05_偷桃', '06_种梨', '20_青凤', '25_陆判', '29_地震', '36_阿宝', '39_口技']
+s4:
+  n_examples: 3
+  example_source_hanzi: [80, 400]        # 示例原文段长度范围（控制输入 token）
+  alignment: length_dp                   # 原文段落 ↔ 人工译文段落：按长度的动态规划对齐（1:1…1:4、2:1）
+  seed_rule: "random.Random(f'{cv.seed}-fold{k}-{model}-run{r}-{story}')"   # 每折固定种子，按调用身份派生
+spar:
+  features: A                            # 只用 A 组特征（config/features_v1.0.yaml）诊断和引导
+  weight_rule: abs_d_construction        # 权重 = 构建集上该模型 S1 与人工译文的 |配对 d|，归一化
+  threshold_quantile: 0.75               # 阈值 τ = 构建集人工译文自身加权偏离度的第 75 百分位（研究者 11-24 决定；敏感性分析 0.50、0.90）
+  feature_flag_z: 1.0                    # 单项特征 |z| > 1 才列入诊断
+  max_flagged_features: 3
+  max_paragraph_share: 0.5               # 最多修改一半段落（至少 1 段）
+  fidelity: llm_check                    # 忠实度检查（同一模型）不通过的段落回退为修改前版本
+  half_gap: true                         # 每项特征本轮只调整差距的一半左右，不越过目标值
+  max_rounds: 2                          # 第 1 轮后重新计算 D；若仍高于 τ，把新数值反馈给模型再改一轮
+  keep_rule: min_D_passing_fidelity      # 保留 D 最低且通过忠实度检查的版本；若都没有使 D 下降，回退为初稿
+s5:
+  threshold_rule: calibrated_q75         # 修订 3：每折、每模型用与 S5 相同的打分提示和示例给构建集人工译文打分，取第 75 百分位为 θ；初稿分数 > θ 才修改
+  max_rounds: 2                          # 与 SPAR 一致：修改后再评分，若仍 ≥ 阈值再改一轮
+  keep_rule: min_score_passing_fidelity  # 保留分数最低且通过忠实度检查的版本；若都没有使分数下降，回退为初稿
+  diagnose_max_tokens: 400
+  examples: same_as_S4                   # 与 S4 同样的示例（同一种子，每折只来自构建集）
+generation:
+  temperature: 0.7
+  fidelity_max_tokens_per_paragraph: 40
+  fidelity_max_tokens_base: 60
+budget_usd: {openai: 45, deepseek: 15}   # 累计上限（含第一阶段）；OpenAI 由 35 提到 45 供第二阶段使用（研究者 11-24 决定）
+trial_stories: ["15_野狗", "27_聂小倩"]
+trial_extra: ["43_胡氏"]                # 再试跑另加：τ=75 百分位下两个模型的 run1 初稿都触发、长度中等（912 字，5 段）

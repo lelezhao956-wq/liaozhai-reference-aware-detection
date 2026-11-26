@@ -1,0 +1,10 @@
+test,detector,AUROC,CI_lo,CI_hi,n_human_texts,n_MT_texts,note
+cross-translator: Giles 1916 (human class replaced),i,0.3485,0.2488,0.4311,19,798,MT filtered by scope_filter
+cross-translator: Mair (8 stories),i,0.7902,0.5829,0.9821,8,336,train on all 35 main stories
+length control: first 300 words,i,0.8455,0.7755,0.9149,35,1470,"Δ vs full length -0.0532 [-0.1226, +0.0136]"
+cross-translator: Giles 1916 (human class replaced),ii,0.1148,0.0346,0.2109,19,798,MT filtered by scope_filter
+cross-translator: Mair (8 stories),ii,0.9706,0.9308,1.0000,8,336,train on all 35 main stories
+length control: first 300 words,ii,0.8661,0.8114,0.9223,35,1470,"Δ vs full length -0.1023 [-0.1594, -0.0414]"
+cross-translator: Giles 1916 (human class replaced),iii,0.1646,0.0683,0.2818,19,798,MT filtered by scope_filter
+cross-translator: Mair (8 stories),iii,0.9769,0.9435,1.0000,8,336,train on all 35 main stories
+length control: first 300 words,iii,0.8828,0.8306,0.9350,35,1470,"Δ vs full length -0.0924 [-0.1474, -0.0380]"

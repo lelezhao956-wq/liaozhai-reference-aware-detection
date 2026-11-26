@@ -1,0 +1,16 @@
+Data licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Jing Zhao and Chunmao Li
+
+The machine translations (data/machine_translations/), corpus manifests (data/manifest/), redacted generation log
+(logs/), results (results/, qc/), plans (plans/), prompt templates (prompts/), and tables and figures (paper/) in this
+repository are licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to share and adapt this material for any purpose, including commercially, provided you give appropriate
+credit, provide a link to the licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exception: the Giles (1916) texts in data/giles_1916/ are in the public domain (Herbert A. Giles, Strange Stories from a
+Chinese Studio, 3rd ed., Kelly & Walsh, 1916) and carry no licence restriction. Code is licensed separately under MIT
+(see LICENSE).

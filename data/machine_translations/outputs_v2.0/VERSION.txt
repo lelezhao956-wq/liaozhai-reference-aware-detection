@@ -1,0 +1,5 @@
+第二阶段 AI 译文 v2.0（S4、S5、SPAR，及 DeepSeek 的 SPAR_q50、SPAR_q90 敏感性分析）
+冻结：2026-11-24 08:42（马来西亚时间）
+文件数：1032；2026-11-24 补入陆判 gpt-5.5 S5 run3（含汉字 4 个，同 S1 初稿，研究者决定纳入）
+提示词 stage2 v1.0；config2 SHA-256 2ec208f4e3737d5b9622edac1b51a74b4dd081e494c431bd8bc3d89c2404dbdb
+只读。

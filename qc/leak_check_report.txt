@@ -1,0 +1,25 @@
+leak check 2026-11-26T21:38:13+08:00
+reference: 121 copyrighted English translation files (143048 distinct 8-word shingles), 86 Chinese source files (45415 distinct 12-character shingles); held in memory only
+scanned: 2096 text files (.csv, .json, .jsonl, .md, .py, .sh, .tsv, .txt, .yaml, .yml) under the repository, .git excluded
+rule: zero 8-word / 12-character hits and zero secret patterns in every file; for translation texts under data/machine_translations/, data/giles_1916/ zero Chinese hits, zero secrets and no English run of 20+ words
+
+incidental English overlap in translation texts (reported, not counted as hits):
+  group                        files files w/ overlap 8-gram windows  matching      %  longest run (words)
+  deepseek-v4-pro_S1             129              103         204922      1320   0.64                   16
+  deepseek-v4-pro_S2             129              105         204848      1300   0.63                   16
+  deepseek-v4-pro_S3             129              103         205064      1338   0.65                   16
+  deepseek-v4-pro_S4             129              110         205722      1738   0.84                   17
+  deepseek-v4-pro_S5             129              103         204929      1320   0.64                   16
+  deepseek-v4-pro_SPAR           129              103         204862      1315   0.64                   16
+  deepseek-v4-pro_SPAR_q50       129              103         204822      1320   0.64                   16
+  deepseek-v4-pro_SPAR_q90       129              103         204841      1319   0.64                   16
+  giles_1916                      22               14          36019        52   0.14                   13
+  gpt-5.5_S1                     129              113         210736      1145   0.54                   19
+  gpt-5.5_S2                     129              113         210844      1113   0.53                   19
+  gpt-5.5_S3                     129              114         210822      1104   0.52                   19
+  gpt-5.5_S4                     129              117         217319      1592   0.73                   17
+  gpt-5.5_S5                     129              112         210181      1141   0.54                   19
+  gpt-5.5_SPAR                   129              108         209518      1107   0.53                   19
+
+hits: 0
+RESULT: ZERO HITS

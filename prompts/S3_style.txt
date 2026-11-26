@@ -1,0 +1,4 @@
+You are a literary style editor. Below is an English draft translation of the story above. Assess its fluency, cohesion and literary quality (rhythm, idiom, a consistent narrative voice and a register suited to a classical tale) without changing the meaning. Output review comments only.
+
+Draft translation:
+{draft}

@@ -1,0 +1,1 @@
+Review your translation against the source, paragraph by paragraph, for (1) accuracy: mistranslations, omissions, additions; (2) fluency: awkward or unidiomatic English; (3) literary style: whether tone, register and narrative voice suit a classical tale. Output review comments only.

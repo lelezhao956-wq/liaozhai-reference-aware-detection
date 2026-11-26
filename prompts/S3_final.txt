@@ -1,0 +1,10 @@
+You are the final reviser. Below are an English draft translation of the story above and comments from a cultural reviewer and a style editor. Revise the draft, adopting the comments you judge correct, and check it against the source for accuracy and completeness (no omissions or additions). Output the full final translation.
+
+Draft translation:
+{draft}
+
+Cultural reviewer's comments:
+{cultural}
+
+Style editor's comments:
+{style}

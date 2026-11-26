@@ -1,0 +1,8 @@
+聊斋志异英译篇章级研究 语料 v1.1
+冻结日期：2026-11-24
+基于 v1.0（v1.0 保持只读、未改动）。v1.0 的 dzwk/、giles/、source/ 原样复制。
+新增：
+- mair1989/：Mair & Mair 1989（Foreign Languages Press）中、与 43 篇重合且不在 v1.0 的 8 篇（画壁、劳山道士、娇娜、妖术、画皮、婴宁、聂小倩、侠女）。扫描版 OCR，清洗与质检见 spar聊斋/qc/v11_corpus_qc.md。
+- minford/：Minford 2006（Penguin Classics）中与 43 篇重合的 27 篇；电子书文字层提取。
+来源说明：作者自有/借阅副本，仅用于本地非公开文本分析。有版权的文本不进入 git，git 中只记录书目信息和哈希。
+评语段：Mair 的 “The Chronicler of the Tales comments” 段落已在 MANIFEST“评语段编号”中标注（未删除）；Minford 未收评语。

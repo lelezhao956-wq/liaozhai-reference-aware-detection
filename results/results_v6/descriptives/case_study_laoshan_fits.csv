@@ -1,0 +1,7 @@
+fit,input,giles_pmachine,machine_min_pmachine,giles_below_all_machine,flagged_at_0.5
+v5 seed20261124 (Table 7),original,0.4719,0.7136,True,False
+raw-s20261124-Giles,raw,0.9843,0.9912,True,True
+raw-s20261125-Giles,raw,0.7987,0.9956,True,True
+raw-s20261126-Giles,raw,0.6418,0.8012,True,True
+norm-s20261124-Giles,norm,0.5535,0.9731,True,True
+normp-s20261124-Giles,normp,0.3158,0.9767,True,False

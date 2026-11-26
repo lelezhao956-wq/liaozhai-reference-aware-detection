@@ -1,0 +1,6 @@
+Below is a faithful English draft translation of the story above. Compared with the target English style (published human translations of these stories), the draft differs as follows:
+{diagnosis}
+Revise paragraphs {targets}. For each listed feature, close only about half of the gap between the current value and the target value in this revision, and never go beyond the target. Change only what is needed for this. You must make these stylistic changes: returning a paragraph unchanged is not acceptable. Keep the meaning of the source exactly. Leave every other paragraph unchanged and do not output it. Output only the revised paragraphs.
+
+Draft translation:
+{draft}

@@ -1,0 +1,70 @@
+pair,feature,d_z (second − first),CI_lo,CI_hi,n_stories,note
+Zhang–Minford,MTLD,+0.458,+0.090,+0.857,22,
+Zhang–Minford,lexical_density,-0.599,-1.212,-0.180,22,
+Zhang–Minford,mean_word_length,+1.218,+0.813,+1.921,22,
+Zhang–Minford,low_frequency_word_ratio,+1.608,+1.257,+2.271,22,
+Zhang–Minford,mean_sentence_length,+1.059,+0.728,+1.600,22,
+Zhang–Minford,sentence_length_sd,+2.931,+2.404,+4.122,22,
+Zhang–Minford,clauses_per_sentence,+0.491,+0.115,+0.914,22,
+Zhang–Minford,mean_dependency_distance,+1.209,+0.803,+1.902,22,
+Zhang–Minford,readability,-1.811,-2.501,-1.478,22,
+Zhang–Minford,connective_density,-1.268,-1.943,-0.915,22,
+Zhang–Minford,pronoun_noun_ratio,+0.401,-0.008,+0.993,22,
+Zhang–Minford,adjacent_sentence_lexical_overlap,-0.565,-1.410,-0.152,22,
+Zhang–Minford,adjacent_sentence_semantic_similarity,+0.078,-0.325,+0.585,22,
+Zhang–Minford,cross_paragraph_cohesion_chain_length,+1.394,+1.081,+2.039,22,
+Zhang–Giles,MTLD,+0.997,+0.455,+2.016,19,
+Zhang–Giles,lexical_density,-1.876,-2.640,-1.508,19,
+Zhang–Giles,mean_word_length,+0.218,-0.238,+0.741,19,
+Zhang–Giles,low_frequency_word_ratio,+0.902,+0.654,+1.341,19,
+Zhang–Giles,mean_sentence_length,+2.717,+2.204,+3.670,19,
+Zhang–Giles,sentence_length_sd,+2.584,+2.047,+3.639,19,
+Zhang–Giles,clauses_per_sentence,+2.587,+2.049,+3.911,19,
+Zhang–Giles,mean_dependency_distance,+3.308,+2.644,+4.967,19,
+Zhang–Giles,readability,-2.843,-4.458,-2.195,19,
+Zhang–Giles,connective_density,+0.232,-0.204,+0.783,19,
+Zhang–Giles,pronoun_noun_ratio,+0.860,+0.476,+1.440,19,
+Zhang–Giles,adjacent_sentence_lexical_overlap,+0.202,-0.253,+0.704,19,
+Zhang–Giles,adjacent_sentence_semantic_similarity,+1.388,+0.821,+2.631,19,
+Zhang–Giles,cross_paragraph_cohesion_chain_length,-2.267,-5.355,-1.544,12,
+Mair–Minford,MTLD,-0.253,,,5,descriptive only (n<8)
+Mair–Minford,lexical_density,-0.950,,,5,descriptive only (n<8)
+Mair–Minford,mean_word_length,-0.758,,,5,descriptive only (n<8)
+Mair–Minford,low_frequency_word_ratio,-0.939,,,5,descriptive only (n<8)
+Mair–Minford,mean_sentence_length,+1.705,,,5,descriptive only (n<8)
+Mair–Minford,sentence_length_sd,+1.331,,,5,descriptive only (n<8)
+Mair–Minford,clauses_per_sentence,+1.466,,,5,descriptive only (n<8)
+Mair–Minford,mean_dependency_distance,+1.525,,,5,descriptive only (n<8)
+Mair–Minford,readability,-1.057,,,5,descriptive only (n<8)
+Mair–Minford,connective_density,-0.056,,,5,descriptive only (n<8)
+Mair–Minford,pronoun_noun_ratio,+0.857,,,5,descriptive only (n<8)
+Mair–Minford,adjacent_sentence_lexical_overlap,+0.275,,,5,descriptive only (n<8)
+Mair–Minford,adjacent_sentence_semantic_similarity,-0.454,,,5,descriptive only (n<8)
+Mair–Minford,cross_paragraph_cohesion_chain_length,+0.445,,,5,descriptive only (n<8)
+Mair–Giles,MTLD,+0.387,,,3,descriptive only (n<8)
+Mair–Giles,lexical_density,-8.643,,,3,descriptive only (n<8)
+Mair–Giles,mean_word_length,-1.622,,,3,descriptive only (n<8)
+Mair–Giles,low_frequency_word_ratio,-0.556,,,3,descriptive only (n<8)
+Mair–Giles,mean_sentence_length,+3.258,,,3,descriptive only (n<8)
+Mair–Giles,sentence_length_sd,+3.220,,,3,descriptive only (n<8)
+Mair–Giles,clauses_per_sentence,+4.131,,,3,descriptive only (n<8)
+Mair–Giles,mean_dependency_distance,+6.981,,,3,descriptive only (n<8)
+Mair–Giles,readability,-4.707,,,3,descriptive only (n<8)
+Mair–Giles,connective_density,+1.375,,,3,descriptive only (n<8)
+Mair–Giles,pronoun_noun_ratio,+2.892,,,3,descriptive only (n<8)
+Mair–Giles,adjacent_sentence_lexical_overlap,+0.169,,,3,descriptive only (n<8)
+Mair–Giles,adjacent_sentence_semantic_similarity,+0.375,,,3,descriptive only (n<8)
+Minford–Giles,MTLD,+1.376,+0.867,+2.445,15,
+Minford–Giles,lexical_density,-0.659,-1.263,-0.209,15,
+Minford–Giles,mean_word_length,-0.739,-1.663,-0.236,15,
+Minford–Giles,low_frequency_word_ratio,-0.492,-1.003,-0.032,15,
+Minford–Giles,mean_sentence_length,+2.175,+1.530,+3.774,15,
+Minford–Giles,sentence_length_sd,+1.051,+0.702,+1.629,15,
+Minford–Giles,clauses_per_sentence,+2.105,+1.593,+3.229,15,
+Minford–Giles,mean_dependency_distance,+2.491,+1.847,+5.344,15,
+Minford–Giles,readability,-1.569,-3.313,-0.972,15,
+Minford–Giles,connective_density,+1.619,+1.141,+2.677,15,
+Minford–Giles,pronoun_noun_ratio,+0.430,-0.065,+0.944,15,
+Minford–Giles,adjacent_sentence_lexical_overlap,+0.454,-0.052,+1.548,15,
+Minford–Giles,adjacent_sentence_semantic_similarity,+1.285,+0.662,+3.140,15,
+Minford–Giles,cross_paragraph_cohesion_chain_length,-1.683,-3.401,-1.320,10,

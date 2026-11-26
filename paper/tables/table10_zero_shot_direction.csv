@@ -1,0 +1,18 @@
+"# source: results_v6/zero_shot_calibrated_direction_loto.csv, results_v6/z3_calibrated_direction_loto.csv, results_v6/descriptives/algorithm1_step1_direction.csv"
+held-out translator,score,pre-specified direction,pooled calibration,Algorithm 1 step 1
+Zhang,LogLik,0.138,"kept: 0.138 [0.078, 0.195]",rejected
+Zhang,LogRank,0.143,"kept: 0.143 [0.086, 0.195]",rejected
+Zhang,Fast-DetectGPT,0.327,"kept: 0.327 [0.249, 0.401]",rejected
+Zhang,Binoculars,0.348,"reversed: 0.652 [0.577, 0.730]","reversed: 0.652 [0.577, 0.730]"
+Mair,LogLik,0.830,"reversed: 0.170 [0.095, 0.221]","reversed: 0.170 [0.095, 0.221]"
+Mair,LogRank,0.842,"reversed: 0.158 [0.086, 0.205]","reversed: 0.158 [0.086, 0.205]"
+Mair,Fast-DetectGPT,0.725,"reversed: 0.275 [0.143, 0.417]","reversed: 0.275 [0.143, 0.417]"
+Mair,Binoculars,0.682,"reversed: 0.318 [0.175, 0.469]","reversed: 0.318 [0.175, 0.469]"
+Minford,LogLik,0.259,"reversed: 0.741 [0.667, 0.825]",rejected
+Minford,LogRank,0.291,"reversed: 0.709 [0.636, 0.793]",rejected
+Minford,Fast-DetectGPT,0.332,"reversed: 0.668 [0.575, 0.768]",rejected
+Minford,Binoculars,0.334,"reversed: 0.666 [0.578, 0.762]","reversed: 0.666 [0.578, 0.762]"
+Giles,LogLik,0.533,"reversed: 0.467 [0.349, 0.586]",rejected
+Giles,LogRank,0.518,"reversed: 0.482 [0.365, 0.601]",rejected
+Giles,Fast-DetectGPT,0.403,"reversed: 0.597 [0.459, 0.732]",rejected
+Giles,Binoculars,0.453,"reversed: 0.548 [0.418, 0.679]",rejected

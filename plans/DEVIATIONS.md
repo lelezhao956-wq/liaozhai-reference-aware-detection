@@ -1,0 +1,149 @@
+# 偏离记录（与计划不同之处，按时间追加）
+
+- 2026-11-23 阶段开始前：在 ~/Desktop/liaozhai_study/ 用旧版提示词对 DeepSeek 预试跑过野狗、聂小倩（16 次调用，$0.0924）。结果仅用于发现问题（野狗被拆段），不计入本阶段数据；费用已计入账本。
+- 2026-11-23T15:42:17Z deepseek-S2-r1-15-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:42:17Z deepseek-S3-r1-15-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:42:25Z openai-S2-r1-15-S2_selfreview 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-23T15:42:26Z openai-S3-r1-15-S3_cultural 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-23T15:42:32Z deepseek-S3-r1-15-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:42:46Z openai-S3-r1-15-S3_style 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-23T15:43:16Z deepseek-S2-r1-27-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:43:17Z deepseek-S3-r1-27-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:43:32Z deepseek-S3-r1-27-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T15:44:32Z openai-S3-r1-27-S3_cultural 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-23T15:44:34Z openai-S2-r1-27-S2_selfreview 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-23T15:45:02Z openai-S3-r1-27-S3_style 质检不合格（finish_reason=incomplete），按规则重跑一次。
+- 2026-11-24 试跑（v0.9）中 S2、S3 单独生成的初译（openai/deepseek × S2_translate、S3_translate × 野狗、聂小倩，共 8 次调用），以及依赖它们的 S2/S3 后续步骤，属于被 v1.0 设计取代的流程，不纳入正式数据；调用和费用仍保留在 logs/ 与 raw/trial/ 中，可以追溯。
+- 2026-11-24 试跑中 12 次评审步骤重跑（400 token 上限导致截断）属于 v0.9 设置问题，不纳入正式数据。
+- 2026-11-24 补记：此前用旧提示词预试跑 DeepSeek 花的 $0.0924（账本行 PILOT-deepseek-16calls）不纳入正式数据，费用计入 DeepSeek 上限。
+- 2026-11-23T16:03:03Z deepseek-S2-r1-01-S2_selfreview 质检不合格（意见超长(346词)），按规则重跑一次。
+- 2026-11-23T16:03:04Z deepseek-S2-r1-06-S2_selfreview 质检不合格（finish_reason=length; 意见超长(435词)），按规则重跑一次。
+- 2026-11-23T16:03:08Z deepseek-S2-r1-07-S2_selfreview 质检不合格（意见超长(385词)），按规则重跑一次。
+- 2026-11-23T16:03:10Z deepseek-S2-r1-02-S2_selfreview 质检不合格（finish_reason=length; 意见超长(401词)），按规则重跑一次。
+- 2026-11-23T16:03:12Z deepseek-S2-r1-03-S2_selfreview 质检不合格（finish_reason=length; 意见超长(426词)），按规则重跑一次。
+- 2026-11-23T16:03:18Z deepseek-S2-r1-04-S2_selfreview 质检不合格（finish_reason=length; 意见超长(398词)），按规则重跑一次。
+- 2026-11-23T16:03:28Z deepseek-S3-r1-08-S3_cultural 质检不合格（finish_reason=length; 意见超长(406词)），按规则重跑一次。
+- 2026-11-23T16:03:34Z deepseek-S3-r1-05-S3_cultural 质检不合格（意见超长(427词)），按规则重跑一次。
+- 2026-11-23T16:03:45Z deepseek-S3-r1-06-S3_cultural 质检不合格（意见超长(362词)），按规则重跑一次。
+- 2026-11-23T16:03:46Z deepseek-S3-r1-01-S3_cultural 质检不合格（finish_reason=length; 意见超长(431词)），按规则重跑一次。
+- 2026-11-23T16:03:51Z deepseek-S3-r1-07-S3_cultural 质检不合格（意见超长(347词)），按规则重跑一次。
+- 2026-11-23T16:03:54Z deepseek-S3-r1-03-S3_cultural 质检不合格（意见超长(304词)），按规则重跑一次。
+- 2026-11-23T16:03:57Z deepseek-S3-r1-08-S3_style 质检不合格（finish_reason=length; 意见超长(460词)），按规则重跑一次。
+- 2026-11-23T16:04:04Z deepseek-S3-r1-02-S3_style 质检不合格（finish_reason=length; 意见超长(463词)），按规则重跑一次。
+- 2026-11-23T16:04:04Z deepseek-S3-r1-05-S3_style 质检不合格（finish_reason=length; 意见超长(477词)），按规则重跑一次。
+- 2026-11-23T16:04:14Z deepseek-S3-r1-01-S3_style 质检不合格（finish_reason=length; 意见超长(488词)），按规则重跑一次。
+- 2026-11-23T16:04:15Z deepseek-S3-r1-06-S3_style 质检不合格（finish_reason=length; 意见超长(472词)），按规则重跑一次。
+- 2026-11-23T16:04:22Z deepseek-S3-r1-07-S3_style 质检不合格（意见超长(443词)），按规则重跑一次。
+- 2026-11-23T16:04:23Z deepseek-S3-r1-03-S3_style 质检不合格（finish_reason=length; 意见超长(507词)），按规则重跑一次。
+- 2026-11-23T16:04:23Z deepseek-S3-r1-04-S3_style 质检不合格（finish_reason=length; 意见超长(538词)），按规则重跑一次。
+- 2026-11-23T16:04:35Z DeepSeek 全量运行中，评审意见普遍超出 250 词并有部分在 700 token 截断，重跑无效；已手动暂停（进程终止，可断点续跑），等待用户决定。
+- 2026-11-23T16:06:10Z 偏离预注册时的 config/stage1.yaml（预注册附录中的哈希）：意见步骤 max_tokens 700 → 1200；质检中“意见超过 250 词”由不合格改为只报告。暂停前用 700 上限完成的 DeepSeek 意见调用（及依赖它们的修改步骤）不纳入正式数据，由新参数重新请求；费用保留在账本中。用户决定。
+- 2026-11-23T16:06:49Z 配置修改及原因：DeepSeek 评审意见中位约 400 词，远超提示要求的 250 词，700 token 上限下近半截断，重跑无效。按用户决定：意见步骤 max_tokens 700 → 1200；评审步骤只有截断（finish_reason=length/incomplete）才判为不合格并重跑，超过 250 词只记录；终稿质检规则不变；检查点中“评审超长”不作为暂停条件，“截断”仍是。
+- 2026-11-23T16:06:49Z 归档：700 上限下完成的 DeepSeek 调用共 52 条（评审 41 条，含重跑；以及依赖这些评审的 S2 修改和 S3 终审 11 条），原始响应、输出文件和 calls.jsonl 记录移到 archive/deepseek_review700/，不进入正式数据。cost_ledger.csv 中对应 52 行的 call_id 加后缀 “#archived-review700”，费用保留，计入上限。已完成的 8 条 S1 初译仍然有效，保留。
+- 2026-11-23T16:07:40Z deepseek-S3-r1-08-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:07:43Z deepseek-S3-r1-02-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:07:49Z deepseek-S3-r1-07-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:08:55Z deepseek-S2-r1-17-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:01Z deepseek-S3-r1-19-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:08Z deepseek-S2-r1-21-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:10Z deepseek-S3-r1-13-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:34Z deepseek-S3-r1-19-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:51Z deepseek-S2-r1-25-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:10:51Z deepseek-S3-r1-24-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:11:35Z deepseek-S2-r1-26-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:11:45Z deepseek-S2-r1-31-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:12:15Z deepseek-S2-r1-27-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:12:23Z deepseek-S2-r1-34-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:12:40Z（11-24 00:12 MYT）配置修改，git 提交 cf46523：评审步骤 max_tokens 1200 → 2000，适用于 DeepSeek 剩余调用和 OpenAI 全部三轮。原因：1200 上限下 DeepSeek 文体编辑意见仍有约 10% 截断（真实的长列表，24–33 条、720–850 词，不是重复输出），为避免夜间暂停，用户预先授权。规则：已正常完成、未截断的评审不重做；已截断的按 2000 上限重跑一次，仍截断则接受并标记“评审截断”；评审截断不作为暂停条件，终稿截断仍是。执行方式：当前进程（1200 上限）不中断，以免丢失在途调用的记录；它结束后立即启动第二遍断点续跑，只重做截断的评审及其下游修改步骤；被取代的 raw 移到 archive/superseded_raw/，并登记在 logs/superseded.csv。
+- 2026-11-23T16:13:04Z deepseek-S2-r1-36-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:13:37Z deepseek-S3-r1-27-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:13:46Z deepseek-S2-r1-37-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:13:59Z deepseek-S3-r1-36-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:14:48Z deepseek-S2-r1-44-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:15:35Z deepseek-S3-r1-45-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:16:13Z deepseek-S2-r1-47-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:16:22Z deepseek-S2-r2-04-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:17:08Z deepseek-S3-r2-05-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:17:20Z deepseek-S3-r2-04-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:17:37Z deepseek-S3-r1-48-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:18:34Z deepseek-S2-r2-17-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:18:59Z deepseek-S2-r2-19-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:19:37Z deepseek-S3-r2-17-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:19:49Z deepseek-S2-r2-22-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:19:56Z deepseek-S3-r2-19-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:20:29Z deepseek-S2-r2-25-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:21:30Z deepseek-S2-r2-27-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:21:34Z deepseek-S3-r2-25-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:21:42Z deepseek-S2-r2-26-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:21:47Z deepseek-S2-r2-35-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:21:48Z deepseek-S3-r2-31-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:22:09Z deepseek-S2-r2-34-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:22:10Z deepseek-S3-r2-25-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:23:29Z deepseek-S3-r2-36-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:23:34Z deepseek-S2-r2-38-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:24:39Z deepseek-S3-r2-41-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:24:46Z deepseek-S3-r2-42-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:25:56Z deepseek-S2-r2-48-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:26:08Z deepseek-S3-r3-01-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:26:24Z deepseek-S3-r3-05-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:26:56Z deepseek-S3-r2-48-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:26:59Z deepseek-S2-r3-07-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:27:27Z deepseek-S3-r3-08-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:27:30Z deepseek-S3-r2-48-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:27:35Z deepseek-S3-r3-09-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:27:57Z deepseek-S2-r3-13-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:29:01Z deepseek-S3-r3-18-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:29:03Z deepseek-S2-r3-21-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:29:58Z deepseek-S3-r3-21-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:30:53Z deepseek-S2-r3-27-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:31:00Z deepseek-S2-r3-26-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:31:27Z deepseek-S2-r3-34-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:31:30Z deepseek-S3-r3-35-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:31:56Z deepseek-S2-r3-36-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:32:27Z deepseek-S2-r3-40-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:33:02Z deepseek-S2-r3-38-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:33:09Z deepseek-S3-r3-36-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:33:34Z deepseek-S2-r3-42-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:33:49Z deepseek-S3-r3-41-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:34:20Z deepseek-S3-r3-38-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:34:23Z deepseek-S3-r3-45-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:34:24Z deepseek-S3-r3-42-S3_style 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:34:32Z deepseek-S2-r3-46-S2_selfreview 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:35:33Z deepseek-S3-r3-47-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:36:07Z deepseek-S3-r3-48-S3_cultural 质检不合格（finish_reason=length），按规则重跑一次。
+- 2026-11-23T16:38:08Z deepseek-S3-r2-19-S3_style 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:13Z deepseek-S2-r2-22-S2_selfreview 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:16Z deepseek-S2-r2-26-S2_selfreview 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:40Z deepseek-S3-r2-17-S3_style 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:44Z deepseek-S3-r2-36-S3_style 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:45Z deepseek-S2-r2-38-S2_selfreview 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:38:54Z deepseek-S3-r2-41-S3_style 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:39:18Z deepseek-S2-r3-13-S2_selfreview 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:39:32Z deepseek-S2-r3-26-S2_selfreview 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:40:32Z deepseek-S3-r3-36-S3_style 评审截断：按 2000 上限重跑一次后仍截断，按规则接受，标记“评审截断”。
+- 2026-11-23T16:41:18Z 检查点脚本修正：DeepSeek 检查点首次运行判为“必须暂停”，原因是账本与 usage 不一致（差 $0.049）。查明为脚本缺陷：试跑与全量调用的 call_id 相同，账本中 14 行试跑记录被误计入全量。修正为同时按阶段（note）匹配后重新检查；实际费用无误。
+- 2026-11-23T17:03:38Z openai-S1-r3-25-S1_translate 质检不合格（含汉字），下一轮重跑一次。
+- 2026-11-23T17:03:41Z OpenAI 第 1 轮检查点“有问题但可继续”：只重发问题条目（每条最多一次），取回后重新检查。第 2 批：1 个请求 {'S1_translate': 1}
+- 2026-11-23T17:13:43Z openai-S1-r3-25-S1_translate-rerun1 质检不合格（含汉字），已重跑过一次，仍不合格，列入待用户处理清单。
+- 2026-11-23T17:14:05Z openai-S1-r3-25-S1_translate（陆判，Mair 子库）重跑一次后仍含汉字（2 处，各 2 个字，共 4 字），按规则接受并列入待研究者处理清单。S2、S3 第 3 次运行的陆判以此为初稿继续；该 S1 终稿质检不合格，冻结时不进入 outputs_v1.0（除非研究者另行决定）。
+- 2026-11-23T23:04:34Z 陆判 gpt-5.5 S1 run3（openai-S1-r3-25-S1_translate-rerun1）含汉字 4 个（P8 两处“佩刀”，模型未译出）。研究者决定原样保留，不删改，不作缺失处理；已补入 outputs_v1.0（共 774 份），MANIFEST.csv 新增“备注”列并标记“含汉字 4 个”，之后重新设为只读。
+- 2026-11-23T23:07:13Z 预注册修订 1：主要终点改为人译与机译分类器的 AUROC（SPAR 对比 S4），B 组风格距离降为次要指标；原 PREREGISTRATION.md 未改动，修订见 repro/PREREGISTRATION_AMENDMENT_1.md。修订在任何 S4、S5、SPAR 数据产生之前提交。研究者决定。
+- 2026-11-23T23:12:29Z 第二阶段试跑（v0.9 提示词）中 SPAR 在野狗上：gpt-5.5 改写过度（平均句长 18.2→10.5，目标 14.7；加权偏离度 1.64→3.12），DeepSeek 原样返回段落（偏离度不变）。试跑期内修改：SPAR_revise 增加“朝目标值移动、不要越过目标、不得原样返回”；可读性“+”方向措辞改为可操作；新增本地保护：加权偏离度未下降则回退为初稿。旧调用移到 archive/superseded_raw/，费用保留在账本中。
+- 2026-11-23T23:20:11Z 预注册修订 2（repro/PREREGISTRATION_AMENDMENT_2.md）：S5 重新定义；SPAR 增加半程调整和两轮反馈；τ 由第 90 百分位改为第 75 百分位，并增加 DeepSeek 的第 50、90 百分位敏感性分析。第二阶段试跑中旧版 S5、SPAR 的 16 次调用及输出移到 archive/stage2_trial_v09_S5_SPAR/，账本对应行加后缀 “#archived-stage2-trial-v09”，费用保留。研究者决定。
+- 2026-11-23T23:20:11Z 预算与时段：OpenAI 累计上限由 $35 提到 $45（第二阶段专用）；第二阶段 DeepSeek 全量不必等非高峰时段，确认后直接运行，接受高峰价（研究者决定）。
+- 2026-11-23T23:21:16Z 第二阶段再试跑：忠实度检查结果解析缺陷（同一行有多段判定时只识别第一段，其余段落被当作未通过而回退），已修正正则后重新运行；已成功的调用按哈希复用，只有因合并结果改变而变化的后续调用重新请求。
+- 2026-11-23T23:25:26Z 预注册修订 3（repro/PREREGISTRATION_AMENDMENT_3.md）：S5 触发阈值由固定的 5 分改为每折、每模型校准的阈值（构建集人工译文自评分的第 75 百分位）。动因：再试跑中 gpt-5.5 自评 3–4 分，固定阈值下从不触发。研究者决定。
+- 2026-11-23T23:25:26Z 运行方式偏离：第二阶段 OpenAI 的 S5 后续轮次（第 1 轮修改及之后）用普通调用（标准价），其余用 Batch。研究者决定，以缩短总时间。
+- 2026-11-24T00:37:31Z 检查点 final2“有问题但可继续”：- 有问题但可继续：1 份终稿质检不通过；只重跑问题条目一次后重新检查。
+- 2026-11-24T01:11:37Z 陆判 gpt-5.5 S5 run3：S5 未触发，终稿即 S1 初稿（含汉字 4 个，P8 两处“佩刀”），总检查中质检不通过，冻结时未纳入。研究者决定纳入 outputs_v2.0（与第一阶段一致），MANIFEST 备注“含汉字 4 个（同 S1 初稿）”，之后重新设为只读。
+- 2026-11-24T02:53:57Z **研究方向调整（研究者决定，看到研究 1 结果之后）**：论文主线改为“多步骤翻译流程是否划算”（A）加“混合检测器”（B），“语域抬高”（C）和“指标盲区”（D）作为机制分析；SPAR 不再作为主角。研究 1 的预注册主要终点照原样报告为“不成立”，研究 1 的所有结果和判定一律不改。本轮新分析全部是看到研究 1 结果后提出的，一律标为探索性分析。交叉评审和研究 2 暂停（预算原因，先做零成本分析再决定），本轮不调用任何付费 API。原则：不删篇目、不改阈值、不挑运行、不挑结果，计划中的每项分析不论结果如何都报告。
+- 2026-11-24T03:54:12Z 探索性分析 v3（跨译者验证）：看到 v2 结果（检测器在 Giles 上 AUROC 低于随机）后提出的第二轮探索性分析。研究 1 和 v2 的结果、判定一律不改；不调用付费 API。设计调整（研究者决定，运行前）：三位译者没有共同覆盖的篇目（文库∩Mair = 0），第 4 项改为训练和测试篇目完全不重叠的留一译者测试，“文库”测试组低功效、单独报告，“留一译者方法有效”只看 Giles 和 Mair 两组；第 3 项改为“各译者 vs 同篇机译”的效应量比较，加上有共同篇目的配对比较，文库↔Mair 用非配对比较。
+- 2026-11-24T06:31:36Z 探索性分析 v4（扩充人工译本）：看到 v3 结果后提出；v3 及之前的结果不改。新增 Mair 1989 原书 8 篇（OCR）与 Minford 2006 的 27 篇（corpus/v1.1；研究者说明为自有或借阅副本，仅用于本地非公开分析，文本不进 git）。v4 跨译者分析统一在无评语范围内进行，与 v3 第 2 项（Mair 未过滤）口径不同。
+- 2026-11-24T06:49:12Z 文本范围差异：研究 1、v2 主分析用 v1.0 全文（10 篇保留评语段）；v2 E/F 和 v3 的 Giles 测试只过滤测试集中的机译；v3 第 2 项（Mair）未过滤；v4 全部在无评语范围内。研究 1、v2、v3 的结果不改；另加 V4-6（repro/EXPLORATORY_PLAN_v4_addendum1.md）：在 v4 范围内按 v3 设计重算 Giles（19 篇）和 Mair（8 篇）的跨译者 AUROC，作为可直接比较的敏感性分析。研究者要求。
+- 2026-11-24T06:59:59Z 研究者把 liaozhai_study/（含 .env、corpus v1.0/v1.1）和若干书籍 PDF 移入 spar聊斋/。处理：(1) .gitignore 排除 liaozhai_study/、giles/、*.pdf（图表 PDF 除外）、原始资料文件夹，核实此前未被 git 跟踪；(2) 在原位置建立符号链接 ~/Desktop/liaozhai_study → spar聊斋/liaozhai_study，使冻结的 config/stage1.yaml 和各脚本中的路径保持可用，不改冻结配置。
+- 2026-11-24（Codex 执行前、首次打分前）：按研究者指示补充 v5 F1 说明：3:1 机器块抽样只作用于训练集；所有测试集及划分与 v4 (iii) 一致；F1 的训练抽样与 (iii) 的 `class_weight="balanced"` 区别明确。无分析结果产生。
+- 2026-11-25T23:24Z v6b（Giles 版式空格检查）：统一格式变体 `normp` 的 Minford 拟合在 MPS 上超过 25 分钟无进展（2026-11-25 v6 `norm` 变体的 Minford 拟合也曾在 MPS 上停滞，重启后完成）。停止后为 `f1b` 增加 `--device` 参数，Minford、Giles 两次拟合改在 CPU 上运行；数据、划分、超参数、种子不变。记录于 repro/EXPLORATORY_PLAN_v6b.md（提交 8ec4607，续跑之前）。
+- 2026-11-26T01:35Z v6c：按论文 Algorithm 1 第 1 步（逐位训练译者检查方向）回顾性重算零样本方向条件；v6 第 4 项原为“训练译者合并后计算一个 AUROC”。原结果不改，两者都报告（计划与脚本先于运行提交：36309b3）。
+- 2026-11-26T02:05Z **实现与计划不符（v5 跨模型）**：v2 计划将跨模型迁移定义为“一个模型训练、另一个模型测试”，但 v5 代码在评估时使用同一模型的机译，results_v5/metrics.csv 中 `cross_model_openai`、`cross_model_deepseek` 实为“单模型内训练与测试”。原数值保留不改，论文补充表 S1 改称 within-model；v6d 补做真正的跨模型迁移（计划与脚本先于运行提交：6cdd85c）。v6d 中 GPT-5.5 方向 5 次拟合在 MPS 上完成；DeepSeek-V4-Pro 方向第 0 折在 MPS 上两次停滞，按 v6d 计划第 3 项改在 CPU 上完成全部 5 折。
+
+- 2026-11-26 v6e（补算 Hybrid 跨策略结果）：v5 的 compare() 把 cross_strategy_* 映射到 iii 预测键 cross_strategy，而 iii_predictions.json 的键名为 strategy，致使 Hybrid 的跨策略预测从未被评估。按 repro/EXPLORATORY_PLAN_v6e.md（提交 372d662，运行之前）补算，未重新拟合；其余方法的 AUROC 与 results_v5/metrics.csv 一致（脚本内断言）。运行环境：设备端 Linux VM，explore_v2 依赖的 ~/Desktop/liaozhai_study 以符号链接指向仓库内 liaozhai_study。输出：results_v6/cross_strategy_hybrid_metrics.csv、cross_strategy_hybrid_paired.csv。

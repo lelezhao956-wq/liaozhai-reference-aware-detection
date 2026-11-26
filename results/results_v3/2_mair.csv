@@ -1,0 +1,4 @@
+detector,AUROC (Mair as human class),CI_lo,CI_hi,permutation p,n_human (stories),n_MT_texts,n_train_texts
+i,0.7902,0.5829,0.9821,0.0029,8,336,1085
+ii,0.9706,0.9308,1.0000,0,8,336,1085
+iii,0.9769,0.9435,1.0000,0,8,336,1085

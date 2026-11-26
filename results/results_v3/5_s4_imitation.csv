@@ -1,0 +1,13 @@
+model,reference,stories,metric,mean dist S1,mean dist S4,Δ (S4 − S1),CI_lo,CI_hi,p_boot,n_stories
+gpt-5.5,Zhang (filtered),19,embedding distance (1 − cos),0.0835,0.0759,-0.0075,-0.0201,+0.0048,0.2240,19
+gpt-5.5,Zhang (filtered),19,style distance (14 features),1.1563,0.8934,-0.2629,-0.3823,-0.1430,0.0000,19
+gpt-5.5,Giles 1916,19,embedding distance (1 − cos),0.1074,0.1132,+0.0058,-0.0016,+0.0140,0.1372,19
+gpt-5.5,Giles 1916,19,style distance (14 features),4.1954,4.8148,+0.6194,+0.5125,+0.7368,0.0000,19
+gpt-5.5,"Zhang (all 35, unfiltered; supplementary)",35,embedding distance (1 − cos),0.0868,0.0783,-0.0085,-0.0161,-0.0009,0.0278,35
+gpt-5.5,"Zhang (all 35, unfiltered; supplementary)",35,style distance (14 features),1.2782,1.0051,-0.2730,-0.3551,-0.1902,0.0000,35
+deepseek-v4-pro,Zhang (filtered),19,embedding distance (1 − cos),0.0813,0.0785,-0.0028,-0.0116,+0.0056,0.5506,19
+deepseek-v4-pro,Zhang (filtered),19,style distance (14 features),1.0556,0.9188,-0.1368,-0.2810,-0.0205,0.0176,19
+deepseek-v4-pro,Giles 1916,19,embedding distance (1 − cos),0.1109,0.1059,-0.0050,-0.0150,+0.0031,0.2784,19
+deepseek-v4-pro,Giles 1916,19,style distance (14 features),4.3477,4.6971,+0.3493,+0.2123,+0.5013,0.0000,19
+deepseek-v4-pro,"Zhang (all 35, unfiltered; supplementary)",35,embedding distance (1 − cos),0.0939,0.0881,-0.0058,-0.0126,+0.0002,0.0574,35
+deepseek-v4-pro,"Zhang (all 35, unfiltered; supplementary)",35,style distance (14 features),1.1534,1.0458,-0.1076,-0.1977,-0.0260,0.0068,35

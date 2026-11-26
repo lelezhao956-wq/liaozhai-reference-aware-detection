@@ -1,0 +1,14 @@
+human reference,detector,system / test set,AUROC,CI_lo,CI_hi,n_human,n_MT
+Giles 1916 (19 stories),i,gpt-5.5 S1,0.9538,0.9049,0.9926,19,57
+Giles 1916 (19 stories),i,gpt-5.5 S2,0.9612,0.9169,0.9945,19,57
+Giles 1916 (19 stories),i,gpt-5.5 S3,0.9557,0.9077,0.9926,19,57
+Giles 1916 (19 stories),i,gpt-5.5 S4,0.9695,0.9270,1.0000,19,57
+Giles 1916 (19 stories),i,gpt-5.5 S5,0.9566,0.9077,0.9945,19,57
+Giles 1916 (19 stories),i,gpt-5.5 SPAR,0.9575,0.9095,0.9945,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro S1,0.9566,0.9086,0.9945,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro S2,0.9584,0.9095,0.9954,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro S3,0.9631,0.9151,0.9972,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro S4,0.9631,0.9151,0.9972,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro S5,0.9566,0.9086,0.9945,19,57
+Giles 1916 (19 stories),i,deepseek-v4-pro SPAR,0.9603,0.9141,0.9945,19,57
+Giles 1916 (19 stories),iii,"all MT systems, both models",0.9978,0.9905,1.0000,19,798

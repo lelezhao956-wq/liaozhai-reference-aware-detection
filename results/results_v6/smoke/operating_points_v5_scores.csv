@@ -1,0 +1,9 @@
+held_out,method,rule,threshold,human_flagged,lo,hi,machine_flagged,lo,hi,n_human,n_machine,n_stories
+Zhang,F1,default p_machine>0.5,0.5,1.0,1.0,1.0,1.0,1.0,1.0,2,8,2
+Zhang,iii,default p_machine>0.5,0.5,1.0,1.0,1.0,1.0,1.0,1.0,2,8,2
+Mair,F1,default p_machine>0.5,0.5,0.5,0.0,1.0,1.0,1.0,1.0,2,8,2
+Mair,iii,default p_machine>0.5,0.5,0.0,0.0,0.0,1.0,1.0,1.0,2,8,2
+Minford,F1,default p_machine>0.5,0.5,0.5,0.0,1.0,1.0,1.0,1.0,2,8,2
+Minford,iii,default p_machine>0.5,0.5,0.0,0.0,0.0,0.75,0.5,1.0,2,8,2
+Giles,F1,default p_machine>0.5,0.5,1.0,1.0,1.0,1.0,1.0,1.0,2,8,2
+Giles,iii,default p_machine>0.5,0.5,1.0,1.0,1.0,1.0,1.0,1.0,2,8,2

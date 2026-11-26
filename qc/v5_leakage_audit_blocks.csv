@@ -1,0 +1,16 @@
+fit,condition,test_story,test_item,train_story,train_item,shared_blocks
+main-fold-1,same_reference,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1
+main-fold-1,cross_translator_Mair,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1
+main-fold-1,cross_translator_Minford,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1
+main-fold-1,cross_translator_Giles,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1
+main-fold-4,same_reference,17_叶生,openai/SPAR/run1,13_娇娜,openai/S4/run2,1
+main-fold-4,same_reference,47_连琐,deepseek/S3/run3,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Mair,17_叶生,openai/SPAR/run1,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Mair,47_连琐,deepseek/S3/run3,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Minford,17_叶生,openai/SPAR/run1,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Minford,47_连琐,deepseek/S3/run3,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Giles,17_叶生,openai/SPAR/run1,13_娇娜,openai/S4/run2,1
+main-fold-4,cross_translator_Giles,47_连琐,deepseek/S3/run3,13_娇娜,openai/S4/run2,1
+cross-model-openai-4,cross_model_openai,17_叶生,openai/SPAR/run1,13_娇娜,openai/S4/run2,1
+loto-Mair,loto_Mair,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1
+loto-Giles,loto_Giles,13_娇娜,openai/S4/run2,47_连琐,deepseek/S3/run3,1

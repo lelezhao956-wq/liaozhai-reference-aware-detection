@@ -1,0 +1,6 @@
+# source: results_v6/f1_z3_metrics_loto.csv
+held-out translator,"original text, seed 20261124","normalisation 1: quotes, dashes, diacritics",normalisation 2: also punctuation/quotation spacing,"original text, 3 seeds (range)","first 300 words, 3 seeds (range)"
+Zhang,"0.891 [0.820, 0.955]","0.960 [0.924, 0.991]","0.987 [0.974, 0.997]",0.807-0.956,0.734-0.854
+Mair,"0.994 [0.976, 1.000]","0.999 [0.998, 1.000]","0.998 [0.990, 1.000]",0.992-0.995,0.947-0.998
+Minford,"0.999 [0.998, 1.000]","1.000 [1.000, 1.000]","1.000 [1.000, 1.000]",0.998-1.000,0.953-0.992
+Giles,"0.891 [0.801, 0.952]","0.924 [0.875, 0.964]","0.934 [0.869, 0.975]",0.891-0.957,0.962-0.978
