@@ -1,23 +1,29 @@
 item,path,sha256,bytes,where_kept,hashed_at
-preregistration,repro/ODYSSEY_PREREGISTRATION.md,d411924e64c67d416ce7850ca5acf76bcf8d61d37c55f237a058bee7e7b3bc27,56078,git (tag odyssey-prereg); public copy,2026-12-06T08:21:24+0800
-corpus manifest,liaozhai_study/corpus/odyssey_v1.0/MANIFEST.csv,9b37a325e75fb51829fb6236a96f03209d4eed0a31fc3355c8bd8c08a07ba1a5,185292,local only (corpus contains translation text),2026-12-06T08:21:24+0800
-frozen thresholds,results_odyssey/frozen/frozen_thresholds.json,c2710a05249bbe62e8dd31057db5bc920081b341eaae2366902b6f1e5caf544c,6857,git; public copy,2026-12-06T08:21:24+0800
-frozen detectors manifest,results_odyssey/frozen/MANIFEST.csv,4da0c2594622c57d9a2aa1871538cf22af96d372fac31fe027aabaaeb70071da,2096,git,2026-12-06T08:21:24+0800
-frozen detectors table,results_odyssey/frozen/detectors.csv,f15143f3eb42b3f018d5e7065c83c69e32b5a91f995201108528292c20f338fa,5683,git,2026-12-06T08:21:24+0800
-"F1 final fit summary (thresholds, weight hashes, reproducibility)",results_odyssey/frozen/final_fit/final_fit_summary.json,cacbb9d4541c6ca0c6479245454d5271c8a7b1861b7f50274b2cfa9f0b1d8e5a,6867,git; public copy,2026-12-06T08:21:24+0800
-F1 final weights,results_odyssey/frozen/final_fit/weights/f1_A/model.safetensors,407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb,498612824,"local only (not in git, not public)",2026-12-06T08:21:24+0800
-F1 final config,results_odyssey/frozen/final_fit/weights/f1_A/config.json,ad7b70f9b4ba5ad8e182a1459b98e963d3166f9e9e5b694fc3ac072c6f35436c,694,local only,2026-12-06T08:21:24+0800
-F1 tokenizer,results_odyssey/frozen/final_fit/weights/f1_A/tokenizer.json,727009a8214ddfa5af1deedf1006d4d06e8e51e54aa5f03566263d4e19bfcdce,3558643,local only,2026-12-06T08:21:24+0800
-iii final classifier,results_odyssey/frozen/final_fit/weights/iii_A.pkl,1d7623ff3f77df960a298ae3a210ee561fd3bb16a1c8ca1dcdca66f4c9a79f08,7643,"local only (not in git, not public)",2026-12-06T08:21:24+0800
-iii final coefficients,results_odyssey/frozen/final_fit/weights/iii_A_params.npz,0ce916d8bfd372226b3bc410c5b82b74e46df8a81a2200565dc09e255bcab56f,7472,"local only (not in git, not public)",2026-12-06T08:21:24+0800
-prompt manifest,prompts/odyssey/MANIFEST.csv,4aa07d2d52275dfd37e04e4966668ebfab71a3085dd89fea3004510bd7c6db06,1221,git; public copy,2026-12-06T08:21:24+0800
-generation config,config/odyssey.yaml,75b0b4b511475f0b35a049d1270edba3ecaf6841eb3cd06ad8a92b6260108043,2458,git,2026-12-06T08:21:24+0800
-selection script,scripts/odyssey_p2a.py,672e6947c5f39fdfa65758e830c5677b26cf01486ddb95087fb21a884f1d0b88,48342,git,2026-12-06T08:21:24+0800
-final-fit script,scripts/odyssey_p2a_final_fit.py,110d74a8773b3c6ff94b752f5a19da9159ee17a4bba36026eee5838ccd039aa2,13946,git,2026-12-06T08:21:24+0800
-selected units,results_odyssey/phase2a/units_selected_92.csv,9898ebcc5178ab3b204ac0007a15ea48ba0852cc69cc5acd1c9eb06c941313fa,5688,git; public copy,2026-12-06T08:21:24+0800
-non-adjacent subset,results_odyssey/phase2a/units_nonadjacent_subset.csv,634afe83a0a5502a93afa6998d805770081aae2f62563ca393c4a3e382a739e4,2831,git; public copy,2026-12-06T08:21:24+0800
-non-adjacent subset rule,results_odyssey/phase2a/units_nonadjacent_subset_rule.json,fee25bc1ffb5c3d4dcbe54f376f1f0f4822aab8f463a33484b9a6cbbe4e32ec1,15235,git; public copy,2026-12-06T08:21:24+0800
-phase prompt: main v8 Odyssey,CLAUDE_CODE_PROMPT_v8_odyssey.md,2cafc1d67a7f007ebb6441b3d5d9db47fa6ce3c45bd42db6d22b3351529b8073,9522,local only,2026-12-06T08:21:24+0800
-phase prompt: phase 2A,CLAUDE_CODE_PROMPT_v8_odyssey_phase2a.md,3a7d04595f87b8bf868ad89b805613a33342bb8ed144c9b4c47a8b057bf4cdd3,17265,local only,2026-12-06T08:21:24+0800
-phase prompt: phase 2A addendum (night rules),CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_addendum.md,1cf621e98c632bf42a36a2031ee751846ebb3955c25e22d5ec6b97d020a2d444,3829,local only,2026-12-06T08:21:24+0800
-phase prompt: phase 2A final,CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_final.md,ee8b82e774507488b0559fa01e3580b929010d661b6f7b6695ecac883155e388,6893,local only,2026-12-06T08:21:24+0800
+preregistration,repro/ODYSSEY_PREREGISTRATION.md,cebe84b5499640fefcd61b2b934baa853e21651b6c2877124b066edb03f18387,61181,git (tag odyssey-prereg); public copy,2026-12-06T08:34:26+0800
+corpus manifest,liaozhai_study/corpus/odyssey_v1.0/MANIFEST.csv,9b37a325e75fb51829fb6236a96f03209d4eed0a31fc3355c8bd8c08a07ba1a5,185292,local only (corpus contains translation text),2026-12-06T08:34:26+0800
+frozen thresholds,results_odyssey/frozen/frozen_thresholds.json,c2710a05249bbe62e8dd31057db5bc920081b341eaae2366902b6f1e5caf544c,6857,git; public copy,2026-12-06T08:34:26+0800
+frozen detectors manifest,results_odyssey/frozen/MANIFEST.csv,4da0c2594622c57d9a2aa1871538cf22af96d372fac31fe027aabaaeb70071da,2096,git,2026-12-06T08:34:26+0800
+frozen detectors table,results_odyssey/frozen/detectors.csv,f15143f3eb42b3f018d5e7065c83c69e32b5a91f995201108528292c20f338fa,5683,git,2026-12-06T08:34:26+0800
+"F1 final fit summary (thresholds, weight hashes, reproducibility)",results_odyssey/frozen/final_fit/final_fit_summary.json,cacbb9d4541c6ca0c6479245454d5271c8a7b1861b7f50274b2cfa9f0b1d8e5a,6867,git; public copy,2026-12-06T08:34:26+0800
+F1 final weights,results_odyssey/frozen/final_fit/weights/f1_A/model.safetensors,407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb,498612824,"local only (not in git, not public)",2026-12-06T08:34:26+0800
+F1 final config,results_odyssey/frozen/final_fit/weights/f1_A/config.json,ad7b70f9b4ba5ad8e182a1459b98e963d3166f9e9e5b694fc3ac072c6f35436c,694,local only,2026-12-06T08:34:26+0800
+F1 tokenizer,results_odyssey/frozen/final_fit/weights/f1_A/tokenizer.json,727009a8214ddfa5af1deedf1006d4d06e8e51e54aa5f03566263d4e19bfcdce,3558643,local only,2026-12-06T08:34:26+0800
+iii final classifier,results_odyssey/frozen/final_fit/weights/iii_A.pkl,1d7623ff3f77df960a298ae3a210ee561fd3bb16a1c8ca1dcdca66f4c9a79f08,7643,"local only (not in git, not public)",2026-12-06T08:34:26+0800
+iii final coefficients,results_odyssey/frozen/final_fit/weights/iii_A_params.npz,0ce916d8bfd372226b3bc410c5b82b74e46df8a81a2200565dc09e255bcab56f,7472,"local only (not in git, not public)",2026-12-06T08:34:26+0800
+prompt manifest,prompts/odyssey/MANIFEST.csv,4aa07d2d52275dfd37e04e4966668ebfab71a3085dd89fea3004510bd7c6db06,1221,git; public copy,2026-12-06T08:34:26+0800
+generation config,config/odyssey.yaml,75b0b4b511475f0b35a049d1270edba3ecaf6841eb3cd06ad8a92b6260108043,2458,git,2026-12-06T08:34:26+0800
+selection script,scripts/odyssey_p2a.py,672e6947c5f39fdfa65758e830c5677b26cf01486ddb95087fb21a884f1d0b88,48342,git,2026-12-06T08:34:26+0800
+final-fit script,scripts/odyssey_p2a_final_fit.py,110d74a8773b3c6ff94b752f5a19da9159ee17a4bba36026eee5838ccd039aa2,13946,git,2026-12-06T08:34:26+0800
+selected units,results_odyssey/phase2a/units_selected_92.csv,9898ebcc5178ab3b204ac0007a15ea48ba0852cc69cc5acd1c9eb06c941313fa,5688,git; public copy,2026-12-06T08:34:26+0800
+non-adjacent subset,results_odyssey/phase2a/units_nonadjacent_subset.csv,634afe83a0a5502a93afa6998d805770081aae2f62563ca393c4a3e382a739e4,2831,git; public copy,2026-12-06T08:34:26+0800
+non-adjacent subset rule,results_odyssey/phase2a/units_nonadjacent_subset_rule.json,fee25bc1ffb5c3d4dcbe54f376f1f0f4822aab8f463a33484b9a6cbbe4e32ec1,15235,git; public copy,2026-12-06T08:34:26+0800
+phase prompt: main v8 Odyssey,CLAUDE_CODE_PROMPT_v8_odyssey.md,2cafc1d67a7f007ebb6441b3d5d9db47fa6ce3c45bd42db6d22b3351529b8073,9522,local only,2026-12-06T08:34:26+0800
+phase prompt: phase 2A,CLAUDE_CODE_PROMPT_v8_odyssey_phase2a.md,3a7d04595f87b8bf868ad89b805613a33342bb8ed144c9b4c47a8b057bf4cdd3,17265,local only,2026-12-06T08:34:26+0800
+phase prompt: phase 2A addendum (night rules),CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_addendum.md,1cf621e98c632bf42a36a2031ee751846ebb3955c25e22d5ec6b97d020a2d444,3829,local only,2026-12-06T08:34:26+0800
+phase prompt: phase 2A final,CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_final.md,ee8b82e774507488b0559fa01e3580b929010d661b6f7b6695ecac883155e388,6893,local only,2026-12-06T08:34:26+0800
+amendment 1: out-of-sample thresholds tau' (H4 (a')),results_odyssey/frozen/frozen_thresholds_amend1.json,2cff4ab452905574b4ca2bf53a4cd602a56177e4368d1350fda4dacf7ee7f0be,4230,git; public copy,2026-12-06T08:34:26+0800
+amendment 1: tau' script,scripts/odyssey_amend1_tau_prime.py,52f910eff09e7ad755052f10000ef56a2a07f20be24db0b455c20a8f8d8a2dfc,7196,git,2026-12-06T08:34:26+0800
+amendment 1: tau' source F1 v5 predictions,results_v5/f1_predictions.json,f4dc313073cf42f7a6d7872e06af944336fcfd2b7af0e1c7233cd8416e367930,849237,git,2026-12-06T08:34:26+0800
+amendment 1: tau' source F1 v6 fits,results_v6/cache/f1v6_fits.json,bd638f5e71c0005ce52c0bf157f4852d3de755b619a583e05460e8a484ecda88,2670741,"local only (cache, gitignored)",2026-12-06T08:34:26+0800
+amendment 1: tau' source iii v5 predictions,results_v5/iii_predictions.json,37176d5b3f4af75e7970b39904958710d8e8232a65ddff834cffb9007809ddf1,924331,git,2026-12-06T08:34:26+0800
+phase prompt: preregistration amendment 1,CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend1.md,e471a5efb790ef26f67478f5c6e677a0f3ff3b7457b848d9c63642758f6cebd4,2709,local only,2026-12-06T08:34:26+0800

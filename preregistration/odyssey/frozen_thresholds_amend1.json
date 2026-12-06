@@ -1,0 +1,115 @@
+{
+ "created": "2026-12-06T08:33:33+0800",
+ "amendment": "v1.1 (CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend1.md)",
+ "script": "scripts/odyssey_amend1_tau_prime.py",
+ "script_sha256": "52f910eff09e7ad755052f10000ef56a2a07f20be24db0b455c20a8f8d8a2dfc",
+ "sources_sha256": {
+  "f1_v5": "f4dc313073cf42f7a6d7872e06af944336fcfd2b7af0e1c7233cd8416e367930",
+  "f1_v6": "bd638f5e71c0005ce52c0bf157f4852d3de755b619a583e05460e8a484ecda88",
+  "iii_v5": "37176d5b3f4af75e7970b39904958710d8e8232a65ddff834cffb9007809ddf1"
+ },
+ "sources": {
+  "f1_v5": "results_v5/f1_predictions.json",
+  "f1_v6": "results_v6/cache/f1v6_fits.json",
+  "iii_v5": "results_v5/iii_predictions.json"
+ },
+ "rule": "tau' = 95th percentile (numpy linear interpolation) of per-text mean held-out human p_machine over the 100 Liaozhai human texts; text flagged machine if p_machine > tau' (f = 1 - p_machine < 1 - tau')",
+ "use": "H4 (a') preregistered sensitivity analysis only; primary H4 (a) threshold unchanged (in-sample rule (ii))",
+ "detectors": {
+  "F1": {
+   "tau_prime_p_machine": 0.9451644446640228,
+   "tau_prime_f": 0.05483555533597717,
+   "in_sample_primary_tau_for_comparison": 0.007950042410657422,
+   "n_human_texts": 100,
+   "by_translator_n": {
+    "Giles": 22,
+    "Mair": 16,
+    "Minford": 27,
+    "Zhang": 35
+   },
+   "held_out_predictions_per_text": {
+    "min": 2,
+    "median": 3.0,
+    "max": 6
+   },
+   "conditions_used": [
+    "v5:cross_model_deepseek",
+    "v5:cross_model_openai",
+    "v5:cross_strategy",
+    "v5:cross_translator_Giles",
+    "v5:cross_translator_Mair",
+    "v5:cross_translator_Minford",
+    "v5:loto_Giles",
+    "v5:loto_Mair",
+    "v5:loto_Minford",
+    "v5:loto_Zhang",
+    "v5:same_reference",
+    "v6:raw-s20261124-Giles",
+    "v6:raw-s20261124-Mair",
+    "v6:raw-s20261124-Minford",
+    "v6:raw-s20261124-Zhang"
+   ],
+   "held_out_human_flagged_at_tau_prime_by_translator": {
+    "Giles": 0.22727272727272727,
+    "Mair": 0.0,
+    "Minford": 0.0,
+    "Zhang": 0.0
+   },
+   "final_model_in_sample_human_flagged_at_tau_prime": 0.0,
+   "final_model_in_sample_machine_flagged_at_tau_prime": 0.981904761904762,
+   "descriptive_alternatives_not_used": {
+    "loto_only": 0.8583862708079698,
+    "excluding_cross_model_and_strategy": 0.9451644446640228,
+    "translator_in_training_story_held_out_only_Zhang": 0.20937936625810005
+   },
+   "devices_of_sources": "v5/v6 Liaozhai fits ran on MPS; the frozen final model runs on CPU",
+   "fits_used": "results_v5 F1: 25 fits (main-fold-0..4, cross-model-openai/deepseek-0..4, cross-strategy-0..4, mair-external-full-main, loto-Zhang/Mair/Minford/Giles), seed 20261124; results_v6 F1: raw-s20261124-{Zhang,Mair,Minford,Giles}"
+  },
+  "iii": {
+   "tau_prime_p_machine": 0.99988779330603,
+   "tau_prime_f": 0.00011220669397005167,
+   "in_sample_primary_tau_for_comparison": 0.37648667628813326,
+   "n_human_texts": 100,
+   "by_translator_n": {
+    "Giles": 22,
+    "Mair": 16,
+    "Minford": 27,
+    "Zhang": 35
+   },
+   "held_out_predictions_per_text": {
+    "min": 2,
+    "median": 2.0,
+    "max": 6
+   },
+   "conditions_used": [
+    "v5:cross_model_deepseek",
+    "v5:cross_model_openai",
+    "v5:cross_translator_Giles",
+    "v5:cross_translator_Mair",
+    "v5:cross_translator_Minford",
+    "v5:cross_translator_Zhang",
+    "v5:loto_Giles",
+    "v5:loto_Mair",
+    "v5:loto_Minford",
+    "v5:loto_Zhang",
+    "v5:same_reference",
+    "v5:strategy"
+   ],
+   "held_out_human_flagged_at_tau_prime_by_translator": {
+    "Giles": 0.22727272727272727,
+    "Mair": 0.0,
+    "Minford": 0.0,
+    "Zhang": 0.0
+   },
+   "final_model_in_sample_human_flagged_at_tau_prime": 0.0,
+   "final_model_in_sample_machine_flagged_at_tau_prime": 0.025714285714285714,
+   "descriptive_alternatives_not_used": {
+    "loto_only": 0.9997884048327459,
+    "excluding_cross_model_and_strategy": 0.99988779330603,
+    "translator_in_training_story_held_out_only_Zhang": 0.5733505062627272
+   },
+   "devices_of_sources": "v5/v6 Liaozhai fits ran on MPS; the frozen final model runs on CPU",
+   "fits_used": "results_v5 iii: all 12 conditions (same_reference, cross_model_openai/deepseek, strategy, cross_translator_{Zhang,Mair,Minford,Giles}, loto_{Zhang,Mair,Minford,Giles}), random_state 20261124"
+  }
+ }
+}
