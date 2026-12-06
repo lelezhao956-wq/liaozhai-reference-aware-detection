@@ -1,6 +1,6 @@
 # 预注册（最终版）：《奥德赛》独立跨语言验证语料（independent cross-linguistic validation corpus）
 
-> **状态：最终版 v1.1（修订 1），已锁定。** v1 带标签 `odyssey-prereg`，Release 为 `odyssey-prereg-v1`；v1.1 带标签 `odyssey-prereg-v1.1`，Release 为 `odyssey-prereg-v1.1`。v1 与 v1.1 都在任何《奥德赛》机器译文生成和任何《奥德赛》打分之前锁定；此后的修订只以新版本号、新标签进行。**原 v1 说明：** 本文件在任何《奥德赛》机器译文生成和任何《奥德赛》检测之前定稿；锁定提交带 git 标签 `odyssey-prereg`，SHA-256 记入 `results_odyssey/prereg_freeze_manifest.csv`，并复制到公开仓库 `liaozhai-reference-aware-detection/preregistration/odyssey/`（GitHub + Zenodo，Release `odyssey-prereg-v1`）。草案历史版本在 `archive/ODYSSEY_PREREGISTRATION_DRAFT.md`。锁定后的任何改动都记入 `repro/DEVIATIONS.md`，不改本文件。
+> **状态：最终版 v1.2（修订 2），已锁定。** v1 带标签 `odyssey-prereg`，Release `odyssey-prereg-v1`，DOI 10.5281/zenodo.24880350；v1.1 带标签 `odyssey-prereg-v1.1`，Release `odyssey-prereg-v1.1`，DOI 10.5281/zenodo.24880716；v1.2 带标签 `odyssey-prereg-v1.2`，Release `odyssey-prereg-v1.2`。总 DOI（concept DOI）待查。v1、v1.1 与 v1.2 都在任何《奥德赛》机器译文生成和任何《奥德赛》打分之前锁定；此后的修订只以新版本号、新标签进行。**原 v1 说明：** 本文件在任何《奥德赛》机器译文生成和任何《奥德赛》检测之前定稿；锁定提交带 git 标签 `odyssey-prereg`，SHA-256 记入 `results_odyssey/prereg_freeze_manifest.csv`，并复制到公开仓库 `liaozhai-reference-aware-detection/preregistration/odyssey/`（GitHub + Zenodo，Release `odyssey-prereg-v1`）。草案历史版本在 `archive/ODYSSEY_PREREGISTRATION_DRAFT.md`。锁定后的任何改动都记入 `repro/DEVIATIONS.md`，不改本文件。
 > 本研究中，《聊斋志异》英译是**发现集**（discovery set）；《奥德赛》英译是 **independent cross-linguistic validation corpus**：检测器、超参数、阈值（或阈值校准规则）与判定标准全部在看到任何《奥德赛》检测结果之前写定。
 
 ## English summary
@@ -29,7 +29,8 @@ Conclusions apply only to these six translations and 92 units. The contamination
 
 | 日期（MYT） | 版本 | 说明 |
 |---|---|---|
-| 2026-12-06 08:32–09:00 | **v1.1（修订 1，锁定）** | **在任何《奥德赛》机器译文生成与任何《奥德赛》打分之前提出并完成。** 依据 `CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend1.md`（SHA-256 e471a5efb790ef26f67478f5c6e677a0f3ff3b7457b848d9c63642758f6cebd4，与用户给出的值一致）。**修订理由：** F1 的 (a) 类主阈值 (ii) 是在最终模型自己的训练集上算出的样本内数值（p(机器) > 0.00795）。最终模型几乎完全分开了训练集，因此这个阈值会系统性地偏严，H4 (a) 中 F1 的人工误报率可能因此被人为抬高。如不加处理，审稿人可以把 H4 (a) 的"支持"解释为样本内校准的产物。**修订内容：** (1) 不改主判定：H4 (a) 的主阈值仍为已锁定的 (ii)，与《聊斋》论文 v6 规则一致。(2) 新增预注册的敏感性分析 H4 (a′)，阈值为样本外阈值 τ′；τ′ 已在本修订中计算并冻结（`results_odyssey/frozen/frozen_thresholds_amend1.json`；见第 4 节、H4 (a′)）。(3) (b) 类不新增拟合，在局限中写明 (b) 类阈值同样是在训练集内校准的。(4) 局限中补充：《聊斋》论文中"按训练译者校准的阈值误报失控"的结论，同样可能部分受样本内校准影响，本研究用 H4 (a′) 检验这一点。v1 的其余内容不变。 |
+| 2026-12-06 08:38 | **v1.2（修订 2，锁定）** | **在任何《奥德赛》机器译文生成与任何《奥德赛》打分之前提出并完成。不改变任何已冻结的数值**（(ii)、τ′ 以及其余阈值不变）。依据 `CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend2.md`（SHA-256 e9a751873937c4ab47c3ae60ad0b69fc84a1b58e5ff12f1226bdf3b5e509f9cc，与用户给出的值一致）。**Zenodo DOI（版本专属）：** v1（`odyssey-prereg-v1`，"Odyssey preregistration v1 (locked 2026-12-06)"）为 10.5281/zenodo.24880350；v1.1（`odyssey-prereg-v1.1`，amendment 1）为 10.5281/zenodo.24880716；总 DOI 在存档页上没有显示，记为待查。**修订理由：** 修订 1 的 τ′ 取自全部折外人工译文，其中 Giles 的预测多数来自训练时没见过 Giles 的拟合，因此 τ′ 混入了换译者带来的偏移，偏宽松。H4 (a) 的阈值来自样本内，偏严；H4 (a′) 的阈值混入了换译者偏移，偏松。两者都不能单独解释为"真实的阈值表现"。**修订内容：** (1) 把 (a) 与 (a′) 明确定义为上下两个界；(2) 新增 H4 (a″)，阈值为同译者、篇目留出的 τ″（F1 0.20938，iii 0.57335；`results_odyssey/frozen/frozen_thresholds_amend2.json`），作为第三个敏感性分析；(3) 用"界"的写法统一替换 H4 (a′) 的解释规则（见 H4）。**被替换的修订 1 原文（H4 (a′) 解释规则）：**"若 H4 (a) 支持而 H4 (a′) 不支持，结论只能写为"阈值失效至少部分来自样本内校准"，不得写成"阈值迁移普遍失效"。若两者都支持，可写为"在样本外阈值下误报失控依然存在"。若 H4 (a) 不支持，H4 (a′) 只作报告。" 其余内容不变。 |
+| 2026-12-06 08:32–08:37 | **v1.1（修订 1，锁定）** | **在任何《奥德赛》机器译文生成与任何《奥德赛》打分之前提出并完成。** 依据 `CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend1.md`（SHA-256 e471a5efb790ef26f67478f5c6e677a0f3ff3b7457b848d9c63642758f6cebd4，与用户给出的值一致）。**修订理由：** F1 的 (a) 类主阈值 (ii) 是在最终模型自己的训练集上算出的样本内数值（p(机器) > 0.00795）。最终模型几乎完全分开了训练集，因此这个阈值会系统性地偏严，H4 (a) 中 F1 的人工误报率可能因此被人为抬高。如不加处理，审稿人可以把 H4 (a) 的"支持"解释为样本内校准的产物。**修订内容：** (1) 不改主判定：H4 (a) 的主阈值仍为已锁定的 (ii)，与《聊斋》论文 v6 规则一致。(2) 新增预注册的敏感性分析 H4 (a′)，阈值为样本外阈值 τ′；τ′ 已在本修订中计算并冻结（`results_odyssey/frozen/frozen_thresholds_amend1.json`；见第 4 节、H4 (a′)）。(3) (b) 类不新增拟合，在局限中写明 (b) 类阈值同样是在训练集内校准的。(4) 局限中补充：《聊斋》论文中"按训练译者校准的阈值误报失控"的结论，同样可能部分受样本内校准影响，本研究用 H4 (a′) 检验这一点。v1 的其余内容不变。 |
 | 2026-12-06 | **最终版 v1（锁定）** | 依据 `CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_final.md`（SHA-256 ee8b82e774507488b0559fa01e3580b929010d661b6f7b6695ecac883155e388，与用户给出的值一致；记入 `results_odyssey/phase2a/run_provenance.json`）落实用户决定 1–10（见下方"用户决定（最终版）"）；记录 Palmer 7 段复核结果（用户人工抽看 2 段 + 用户委托的独立 AI 复核 7 段，一致率 7/7，判定不变），删除草案中全部待决标记；冻结前按用户指示把 H5 软件改回 R + lme4/lmerTest（R 4.6.2、lme4 2.1.0、lmerTest 3.2.1；statsmodels 降为备选），消除模糊措辞，完成 F1/iii 最终拟合与冻结，然后锁定。 |
 | 2026-12-06 02:06 | 补充指令 | 收到 `CLAUDE_CODE_PROMPT_v8_odyssey_phase2a_addendum.md`（夜间无人值守规则；SHA-256 1cf621e98c632bf42a36a2031ee751846ebb3955c25e22d5ec6b97d020a2d444，与用户给出的值一致；记入 run_provenance.json）。此后的自行决定见 `results_odyssey/phase2a/night_decisions.csv` 与 PHASE2A_REPORT.md"夜间自动决定"表。 |
 | 2026-12-06 | 草案 d1 | 依据 `CLAUDE_CODE_PROMPT_v8_odyssey_phase2a.md`（SHA-256 3a7d04595f87b8bf868ad89b805613a33342bb8ed144c9b4c47a8b057bf4cdd3；大小与修改时间见 `results_odyssey/phase2a/run_provenance.json`）起草。 |
@@ -198,7 +199,13 @@ Conclusions apply only to these six translations and 92 units. The contamination
       - 这些拟合都在 MPS 上运行。
     - **数值**：F1 的 τ′ = 0.94516（τ′_f = 0.05484）；iii 的 τ′ = 0.99989（τ′_f = 0.00011）。p(机器) > τ′ 判为机器。
     - **τ′ 的构成**：在折外预测中，Giles 有 22.7% 的人工译文高于 τ′，其余 3 位译者都是 0%。τ′ 主要由 Giles 在跨译者条件（训练集中没有 Giles）下的分数决定，所以它反映的不只是"样本外"，也包括"译者外"的偏移。
-    - **描述性对照（不用于判定）**：只用"译者在训练中、只有篇目留出"的预测（只有 Zhang）时，τ′ 为 F1 0.209、iii 0.573；只用 LOTO 时为 F1 0.858、iii 0.99979。
+    - **描述性对照（不用于判定）**：只用"译者在训练中、只有篇目留出"的预测（只有 Zhang）时，τ′ 为 F1 0.209、iii 0.573；只用 LOTO 时为 F1 0.858、iii 0.99979。（修订 2 将前者正式定为 τ″，见下。）
+  - **同译者、篇目留出的阈值 τ″（修订 2，只用于 H4 (a″)）**：τ″ 由 `scripts/odyssey_amend2_tau_dprime.py` 计算，没有重新训练任何模型，已冻结于 `results_odyssey/frozen/frozen_thresholds_amend2.json`。
+    - **所用预测**：《聊斋》折外预测中，只取"该译者在训练集内、只有篇目被留出"的人工译文预测；只有 Zhang 满足（35 篇）。处理规则与 τ′ 相同：先按文本取平均，再取 p(机器) 的第 95 百分位数（numpy 线性插值）。
+    - **所用拟合**：
+      - F1：`results_v5/f1_predictions.json` 中的 same_reference、cross_model_openai、cross_model_deepseek、cross_strategy，每篇 4 个预测，种子 20261124。v6 的拟合都是 LOTO（译者被留出），因此不用。
+      - iii：`results_v5/iii_predictions.json` 中的 same_reference、cross_model_openai、cross_model_deepseek、strategy、cross_translator_Zhang，每篇 5 个预测。
+    - **数值**：F1 的 τ″ = 0.20938（τ″_f = 0.79062）；iii 的 τ″ = 0.57335（τ″_f = 0.42665）。p(机器) > τ″ 判为机器。
 
 **(b) 冻结程序（《奥德赛》内部重做五种验证方案）：** 超参数、训练流程、阈值校准规则与《聊斋》相同，但在《奥德赛》训练数据上重新训练、按规则重新校准；规则冻结，数值由规则产生。
 - 五种验证方案（单元按卷分为 5 个卷组：卷 1–5、6–10、11–15、16–20、21–24，所有训练/测试划分都按卷组，不让同一卷同时出现在训练与测试中）：
@@ -248,8 +255,17 @@ Conclusions apply only to these six translations and 92 units. The contamination
   - **(a′)（修订 1，预注册的敏感性分析）**：F1 与 iii 的冻结最终模型（与 (a) 相同），阈值改用冻结的样本外阈值 τ′（`frozen_thresholds_amend1.json`：F1 0.94516，iii 0.99989），FA′_r = P(p(机器) > τ′ | 人工, 译者 r)。
     - 检验与判定规则与 H4 (a) 相同：主方法单侧检验，H0: FA′_r ≤ 0.05，Holm 校正后 p < 0.05 → 支持。
     - 单独成族：F1 5 个、iii 5 个，各自 Holm 校正。不计入 H4 (a) 的家族，也不改变 H4 (a) 的主判定。
-    - **解释规则**：若 H4 (a) 支持而 H4 (a′) 不支持，结论只能写为"阈值失效至少部分来自样本内校准"，不得写成"阈值迁移普遍失效"。若两者都支持，可写为"在样本外阈值下误报失控依然存在"。若 H4 (a) 不支持，H4 (a′) 只作报告。
+    - **"界"的定义（修订 2）**：(a) 的阈值来自样本内，偏严，是**严格界**；(a′) 的阈值混入了换译者偏移，偏松，是**宽松界**；(a″) 介于两者之间，是同译者、篇目留出的校准。
     - **说明**：τ′ 主要由 Giles 的跨译者折外分数决定（见第 4 节），比 (ii) 宽松得多，所以 H4 (a′) 是偏保守（不易支持）的检验。
+  - **(a″)（修订 2，预注册的敏感性分析）**：F1 与 iii 的冻结最终模型（与 (a) 相同），阈值改用冻结的同译者、篇目留出阈值 τ″（`frozen_thresholds_amend2.json`：F1 0.20938，iii 0.57335），FA″_r = P(p(机器) > τ″ | 人工, 译者 r)。
+    - 检验与判定规则同 H4 (a)：主方法单侧检验，H0: FA″_r ≤ 0.05，Holm 校正后 p < 0.05 → 支持。
+    - 单独成族：F1 5 个、iii 5 个，各自 Holm 校正。不计入 H4 (a) 或 (a′) 的家族。
+  - **H4 (a)、(a′)、(a″) 的解释规则（修订 2，取代修订 1 的写法）**：
+    - (a) 支持、(a″) 支持（不论 (a′) 如何）：可以写"在同译者样本外校准下，阈值迁移到新译者时误报仍然失控"。这是最强的表述。
+    - (a) 支持、(a″) 不支持：只能写"阈值失效依赖校准方式；样本内校准会夸大误报"，不得写成"阈值迁移普遍失效"。
+    - (a′) 的结果一律作为"宽松界"报告。(a′) 也支持，说明即使在偏宽松的阈值下误报仍然失控；(a′) 不支持，不单独作为任何结论的依据。
+    - (a) 不支持时，(a′) 与 (a″) 只作报告。
+    - "支持"均指该族中至少一个译者的检验在 Holm 校正后显著（与 H4 (a) 相同）。
 - 判定：至少一个译者的 FA_r 显著高于名义 5%：主方法单侧检验（logit 尺度 jackknife t(23) 统计量，H0: FA_r ≤ 0.05），Holm 校正后 p < 0.05 → 支持。FA_r = 0 或 1 时用 0.5 连续性修正后的 logit。另报告单侧精确二项检验（忽略聚类）作为敏感性分析。家族：每个检测器 × 5 个主分析译者（每个检测器一个家族，5 个检验），(a)、(b) 分开；F1/iii 的规则 (i) 为附报，不计入家族。
 
 ### H5 译者间差异不能仅用出版年代解释（范围收窄）
@@ -280,7 +296,8 @@ Conclusions apply only to these six translations and 92 units. The contamination
 13. (b) 类跨模型、跨策略、跨译者方案以 Kline 代替 Murray 作参照译者（用户决定第 3 条）。
 14. H5 逐一剔除译本：5 个译本各剔除一次（见 H5、6A.5）。
 15. F1 与 iii 的 (a) 类阈值规则 (i)（默认 0.5），与主判定规则 (ii) 并列报告。
-16. **H4 (a′)（修订 1）**：F1 与 iii 用冻结的样本外阈值 τ′ 重做 H4 (a)。单独成族，判定与解释规则见 H4。
+16. **H4 (a′)（修订 1；修订 2 定为宽松界）**：F1 与 iii 用冻结的样本外阈值 τ′ 重做 H4 (a)。单独成族，判定与解释规则见 H4。
+17. **H4 (a″)（修订 2）**：F1 与 iii 用冻结的同译者、篇目留出阈值 τ″ 重做 H4 (a)。单独成族，判定与解释规则见 H4。
 
 ---
 
@@ -305,6 +322,7 @@ Conclusions apply only to these six translations and 92 units. The contamination
 - 结论只适用于主分析的 5 个译本（含 Palmer 的结果为敏感性分析）和 92 个单元；最高层级只有 24 个聚类，推断精度受此限制。
 - 污染检查是风险评估，**不能证明**模型训练时没有见过某个译本，论文中须如此表述。
 - (b) 类结果是"同一程序在另一作品上的表现"，不是对《聊斋》数值的迁移检验；(a) 类结果才是跨作品迁移检验。
+- **（修订 2）τ″ 只来自 1 位译者**（Zhang，35 篇），代表性有限；其他《聊斋》译者没有"译者在训练中、只有篇目留出"的折外预测。
 - **（修订 1）(b) 类阈值同样在训练集内校准**：规则 (ii) 用训练人工文本，与《聊斋》论文做法一致。本研究不为 (b) 类新增样本外校准拟合，因为成本过高。
 - **（修订 1）** 《聊斋》论文中"按训练译者校准的阈值误报失控"的结论，同样可能部分受样本内校准影响；本研究用 H4 (a′) 检验这一点。
 - F1 与 iii 的 (a) 类模型是为本研究在《聊斋》全部数据上新拟合的最终模型，与《聊斋》论文中报告的折内模型不是同一个模型；其阈值 (ii) 是在训练集上计算的样本内数值。F1 最终模型几乎完全分开其训练集（规则 (i) 下训练人工误判 0%、机器检出 100%），因此 F1 的 (ii) 阈值很严（p(机器) > 0.00795 即判机器）；这一数值在任何《奥德赛》打分之前按规则得出，不作调整。
@@ -388,8 +406,8 @@ Conclusions apply only to these six translations and 92 units. The contamination
 | Z1a/Z1b/Z2 | Qwen/Qwen2.5-1.5B @8faed761…（文件哈希见 Z1a_model_files.json） | 同模型 tokenizer.json | 原文 UTF-8（经 2.4 规范化）；spaCy 句子切分；≤ 1024 token 的句界分块；不改大小写 | Z1a −logp、Z1b +logrank、Z2 −判别量 | 块分数按词数加权平均 | `frozen_thresholds.json`（来源 results_v5/z12_scores.csv） |
 | Z3 | Qwen2.5-1.5B 与 -Instruct @989aa798… | 同上 | 同上 | +Binoculars | 同上 | 同上（来源 results_v6/cache/z3_binoculars_by_sha.json） |
 | P2 | roberta-base-openai-detector @6cba99c0… | 同模型 | 句界分块 510 + 2 特殊 token（最大 512），无步长重叠 | f = 1 − p(机器) | 词数加权平均 | 同上（来源 results_v5/p2_scores.csv） |
-| F1 | roberta-base @e2da8e2f… + 《聊斋》最终拟合权重（`final_fit/weights/f1_A/model.safetensors`，SHA-256 407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb） | 同模型 | 同 P2 | f = 1 − p(机器) | 词数加权平均 | 主判定 (ii)：p(机器) > 0.0079500（τ_f = 0.99205） 判机器（训练人工第 95 百分位数）；附报 (i)：p(机器) > 0.5（`final_fit_summary.json`）；H4 (a′)：τ′ = 0.94516（`frozen_thresholds_amend1.json`） |
-| iii | all-mpnet-base-v2 @e8c3b32e… + 《聊斋》最终逻辑回归（`final_fit/weights/iii_A.pkl`，SHA-256 1d7623ff…9f08；训练集均值/标准差随模型保存） | 同模型 | 特征 A+B（features.py）+ MPNet 嵌入；训练集均值/标准差标准化 | f = P(人工) = 1 − p(机器) | 整篇 | 主判定 (ii)：p(机器) > 0.37649（即 f < 0.62351）判机器（训练人工第 95 百分位数）；附报 (i)：p(机器) > 0.5（`final_fit_summary.json`）；H4 (a′)：τ′ = 0.99989（`frozen_thresholds_amend1.json`） |
+| F1 | roberta-base @e2da8e2f… + 《聊斋》最终拟合权重（`final_fit/weights/f1_A/model.safetensors`，SHA-256 407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb） | 同模型 | 同 P2 | f = 1 − p(机器) | 词数加权平均 | 主判定 (ii)：p(机器) > 0.0079500（τ_f = 0.99205） 判机器（训练人工第 95 百分位数）；附报 (i)：p(机器) > 0.5（`final_fit_summary.json`）；H4 (a′)：τ′ = 0.94516（`frozen_thresholds_amend1.json`）；H4 (a″)：τ″ = 0.20938（`frozen_thresholds_amend2.json`） |
+| iii | all-mpnet-base-v2 @e8c3b32e… + 《聊斋》最终逻辑回归（`final_fit/weights/iii_A.pkl`，SHA-256 1d7623ff…9f08；训练集均值/标准差随模型保存） | 同模型 | 特征 A+B（features.py）+ MPNet 嵌入；训练集均值/标准差标准化 | f = P(人工) = 1 − p(机器) | 整篇 | 主判定 (ii)：p(机器) > 0.37649（即 f < 0.62351）判机器（训练人工第 95 百分位数）；附报 (i)：p(机器) > 0.5（`final_fit_summary.json`）；H4 (a′)：τ′ = 0.99989（`frozen_thresholds_amend1.json`）；H4 (a″)：τ″ = 0.57335（`frozen_thresholds_amend2.json`） |
 
 - 截断：分块时不截断文本（过长句按 1024 / 510 token 硬切）；不使用步长重叠。
 - 规定：(a) 类检验中上述各项在《奥德赛》上一律不得改动；任何改动都使该结果不再称为跨作品验证，只能标为探索性。

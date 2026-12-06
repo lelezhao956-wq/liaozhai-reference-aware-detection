@@ -1,0 +1,77 @@
+{
+ "created": "2026-12-06T08:38:40+0800",
+ "amendment": "v1.2 (CLAUDE_CODE_PROMPT_v8_odyssey_prereg_amend2.md)",
+ "script": "scripts/odyssey_amend2_tau_dprime.py",
+ "script_sha256": "41c73218d595fe3f3baf42e3eea11f3c162400288e5033c40fefce3b52545a9a",
+ "helper": "scripts/odyssey_amend1_tau_prime.py",
+ "helper_sha256": "52f910eff09e7ad755052f10000ef56a2a07f20be24db0b455c20a8f8d8a2dfc",
+ "sources_sha256": {
+  "f1_v5": "f4dc313073cf42f7a6d7872e06af944336fcfd2b7af0e1c7233cd8416e367930",
+  "iii_v5": "37176d5b3f4af75e7970b39904958710d8e8232a65ddff834cffb9007809ddf1"
+ },
+ "rule": "tau'' = 95th percentile (numpy linear interpolation) of per-text mean held-out human p_machine, using only predictions from fits whose training set contained the same translator (only the story held out); text flagged machine if p_machine > tau''",
+ "use": "H4 (a'') preregistered sensitivity analysis only; primary H4 (a) threshold and tau' unchanged",
+ "detectors": {
+  "F1": {
+   "tau_dprime_p_machine": 0.20937936625810005,
+   "tau_dprime_f": 0.7906206337419,
+   "conditions_used": [
+    "v5:cross_model_deepseek",
+    "v5:cross_model_openai",
+    "v5:cross_strategy",
+    "v5:same_reference"
+   ],
+   "translators": [
+    "Zhang"
+   ],
+   "n_human_texts": 35,
+   "held_out_predictions_per_text": {
+    "min": 4,
+    "max": 4
+   },
+   "held_out_human_flagged_at_tau_dprime": 0.05714285714285714,
+   "for_comparison": {
+    "tau_in_sample_ii": 0.007950042410657422,
+    "tau_prime_amend1": 0.9451644446640228
+   },
+   "final_model_in_sample_human_flagged_at_tau_dprime_by_translator": {
+    "Zhang": 0.0,
+    "Mair": 0.0625,
+    "Minford": 0.0,
+    "Giles": 0.0
+   },
+   "limitation": "tau'' comes from one translator (Zhang, 35 texts); representativeness is limited"
+  },
+  "iii": {
+   "tau_dprime_p_machine": 0.5733505062627272,
+   "tau_dprime_f": 0.4266494937372728,
+   "conditions_used": [
+    "v5:cross_model_deepseek",
+    "v5:cross_model_openai",
+    "v5:cross_translator_Zhang",
+    "v5:same_reference",
+    "v5:strategy"
+   ],
+   "translators": [
+    "Zhang"
+   ],
+   "n_human_texts": 35,
+   "held_out_predictions_per_text": {
+    "min": 5,
+    "max": 5
+   },
+   "held_out_human_flagged_at_tau_dprime": 0.05714285714285714,
+   "for_comparison": {
+    "tau_in_sample_ii": 0.37648667628813326,
+    "tau_prime_amend1": 0.99988779330603
+   },
+   "final_model_in_sample_human_flagged_at_tau_dprime_by_translator": {
+    "Zhang": 0.02857142857142857,
+    "Mair": 0.0,
+    "Minford": 0.0,
+    "Giles": 0.0
+   },
+   "limitation": "tau'' comes from one translator (Zhang, 35 texts); representativeness is limited"
+  }
+ }
+}
