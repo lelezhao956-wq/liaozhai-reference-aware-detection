@@ -1,0 +1,208 @@
+{
+ "created": "2026-12-06T08:20:15+0800",
+ "script": "scripts/odyssey_p2a_final_fit.py",
+ "script_sha256": "110d74a8773b3c6ff94b752f5a19da9159ee17a4bba36026eee5838ccd039aa2",
+ "env": {
+  "python": "3.9.6",
+  "torch": "2.8.0",
+  "transformers": "4.57.6",
+  "sklearn": "1.6.1",
+  "numpy": "1.26.4"
+ },
+ "F1": {
+  "fit": {
+   "tag": "A",
+   "device": "cpu",
+   "threads": 7,
+   "seed": 20261124,
+   "model": "FacebookAI/roberta-base",
+   "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+   "hyperparameters": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "batch_size": 8,
+    "warmup_ratio": 0.1,
+    "schedule": "linear",
+    "machine_block_cap": "3 x human blocks (rng seed 20261124)",
+    "max_length": 512
+   },
+   "human_blocks": 503,
+   "machine_blocks": 1509,
+   "machine_blocks_before_cap": 5804,
+   "optimizer_steps": 756,
+   "train_seconds": 3890,
+   "total_seconds": 4748,
+   "composition": {
+    "human_texts_by_translator": {
+     "Zhang": 35,
+     "Mair": 16,
+     "Minford": 27,
+     "Giles": 22
+    },
+    "n_human": 100,
+    "machine_texts_by_model_system": {
+     "deepseek/S1": 129,
+     "deepseek/S2": 129,
+     "deepseek/S3": 129,
+     "deepseek/S4": 129,
+     "deepseek/S5": 129,
+     "openai/S1": 129,
+     "openai/S2": 129,
+     "openai/S3": 129,
+     "openai/S4": 129,
+     "openai/S5": 129
+    },
+    "n_machine": 1290,
+    "n_stories": 43,
+    "training_set_sha256": "20cf4ef072f3110709868885b623a0e8f4cacf475a7a725cf592a51e19523f62"
+   },
+   "files_sha256": {
+    "config.json": "ad7b70f9b4ba5ad8e182a1459b98e963d3166f9e9e5b694fc3ac072c6f35436c",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "model.safetensors": "407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb",
+    "special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+    "tokenizer.json": "727009a8214ddfa5af1deedf1006d4d06e8e51e54aa5f03566263d4e19bfcdce",
+    "tokenizer_config.json": "4ea8648e4067230942ac6b32dd61328675bc99ae0a9f4cc665c30a95f0f68712",
+    "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+   },
+   "label_convention": "label 0 = machine, 1 = human; p_machine = softmax(logits)[0]"
+  },
+  "thresholds": {
+   "i_default_0.5": {
+    "p_machine_threshold": 0.5,
+    "tau_f": 0.5,
+    "rule": "text flagged machine if p_machine > threshold, i.e. f = 1 - p_machine < tau_f",
+    "in_sample_human_flagged": 0.0,
+    "in_sample_machine_flagged": 1.0,
+    "in_sample_human_flagged_by_translator": {
+     "Giles": 0.0,
+     "Mair": 0.0,
+     "Minford": 0.0,
+     "Zhang": 0.0
+    }
+   },
+   "ii_train_human_p95": {
+    "p_machine_threshold": 0.007950042410657422,
+    "tau_f": 0.9920499575893426,
+    "rule": "text flagged machine if p_machine > threshold, i.e. f = 1 - p_machine < tau_f",
+    "in_sample_human_flagged": 0.05,
+    "in_sample_machine_flagged": 1.0,
+    "in_sample_human_flagged_by_translator": {
+     "Giles": 0.13636363636363635,
+     "Mair": 0.0625,
+     "Minford": 0.037037037037037035,
+     "Zhang": 0.0
+    }
+   },
+   "primary": "ii_train_human_p95",
+   "note": "in-sample: the final model is scored on its own training texts (same as the v6 rule, which computes the 95th percentile of training-human p_machine with the fitted model); numpy linear interpolation"
+  },
+  "reproducibility_rerun_B": {
+   "tensors_bitwise_identical": true,
+   "max_abs_weight_diff": 0.0,
+   "max_abs_train_score_diff": 0.0,
+   "model_safetensors_sha256_equal": true
+  },
+  "weights_dir": "results_odyssey/frozen/final_fit/weights/f1_A (gitignored)"
+ },
+ "iii": {
+  "fit": {
+   "tag": "A",
+   "device": "cpu",
+   "seed": 20261124,
+   "classifier": "sklearn LogisticRegression(C=1.0, class_weight=balanced, max_iter=2000, random_state=20261124), L2",
+   "design": "MPNet embedding (sentence-transformers/all-mpnet-base-v2@e8c3b32e) + standardized features A+B (scripts/features.py); NaN -> training mean",
+   "n_features_total": 782,
+   "feature_names_AB": [
+    "MTLD",
+    "lexical_density",
+    "mean_word_length",
+    "low_frequency_word_ratio",
+    "mean_sentence_length",
+    "sentence_length_sd",
+    "clauses_per_sentence",
+    "mean_dependency_distance",
+    "readability",
+    "connective_density",
+    "pronoun_noun_ratio",
+    "adjacent_sentence_lexical_overlap",
+    "adjacent_sentence_semantic_similarity",
+    "cross_paragraph_cohesion_chain_length"
+   ],
+   "n_iter": [
+    45
+   ],
+   "composition": {
+    "human_texts_by_translator": {
+     "Zhang": 35,
+     "Mair": 16,
+     "Minford": 27,
+     "Giles": 22
+    },
+    "n_human": 100,
+    "machine_texts_by_model_system": {
+     "deepseek/S1": 129,
+     "deepseek/S2": 129,
+     "deepseek/S3": 129,
+     "deepseek/S4": 129,
+     "deepseek/S5": 129,
+     "openai/S1": 129,
+     "openai/S2": 129,
+     "openai/S3": 129,
+     "openai/S4": 129,
+     "openai/S5": 129
+    },
+    "n_machine": 1290,
+    "n_stories": 43,
+    "training_set_sha256": "20cf4ef072f3110709868885b623a0e8f4cacf475a7a725cf592a51e19523f62"
+   },
+   "seconds": 1,
+   "files_sha256": {
+    "iii_A.pkl": "1d7623ff3f77df960a298ae3a210ee561fd3bb16a1c8ca1dcdca66f4c9a79f08",
+    "iii_A_params.npz": "0ce916d8bfd372226b3bc410c5b82b74e46df8a81a2200565dc09e255bcab56f"
+   },
+   "code_sha256": {
+    "scripts/features.py": "96fee105fe770e9316c68eda8fe074927c3d4813f811b37a6bacf33b8e42b76f",
+    "scripts/explore_v2.py": "c9dba5f8682b13b803998b676e22a58a2f99d2aecce6b5bd3bac1fed51ba6748"
+   }
+  },
+  "thresholds": {
+   "i_default_0.5": {
+    "p_machine_threshold": 0.5,
+    "tau_f": 0.5,
+    "rule": "text flagged machine if p_machine > threshold, i.e. f = 1 - p_machine < tau_f",
+    "in_sample_human_flagged": 0.02,
+    "in_sample_machine_flagged": 0.9771428571428571,
+    "in_sample_human_flagged_by_translator": {
+     "Giles": 0.0,
+     "Mair": 0.0,
+     "Minford": 0.0,
+     "Zhang": 0.05714285714285714
+    }
+   },
+   "ii_train_human_p95": {
+    "p_machine_threshold": 0.37648667628813326,
+    "tau_f": 0.6235133237118667,
+    "rule": "text flagged machine if p_machine > threshold, i.e. f = 1 - p_machine < tau_f",
+    "in_sample_human_flagged": 0.05,
+    "in_sample_machine_flagged": 0.9904761904761905,
+    "in_sample_human_flagged_by_translator": {
+     "Giles": 0.09090909090909091,
+     "Mair": 0.0,
+     "Minford": 0.0,
+     "Zhang": 0.08571428571428572
+    }
+   },
+   "primary": "ii_train_human_p95",
+   "note": "in-sample: the final model is scored on its own training texts (same as the v6 rule, which computes the 95th percentile of training-human p_machine with the fitted model); numpy linear interpolation"
+  },
+  "reproducibility_rerun_B": {
+   "params_identical": true,
+   "max_abs_param_diff": 0.0,
+   "max_abs_train_score_diff": 0.0,
+   "params_npz_sha256_equal": true
+  },
+  "weights": "results_odyssey/frozen/final_fit/weights/iii_A.pkl (gitignored)"
+ }
+}

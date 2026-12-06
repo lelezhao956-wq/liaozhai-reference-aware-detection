@@ -1,0 +1,15 @@
+# Preregistration: *Odyssey* independent cross-linguistic validation
+
+This folder holds the locked preregistration for a one-shot validation, on English translations of Homer's *Odyssey*, of the findings first made on English translations of the *Liaozhai zhiyi* (the discovery set of this repository). The files were locked on 2026-12-06, before any machine translation of the *Odyssey* was generated and before any detector was run on any *Odyssey* text. In the original private project the lock commit carries the git tag `odyssey-prereg`.
+
+| File | Content |
+|---|---|
+| `ODYSSEY_PREREGISTRATION.md` | The preregistration (mostly in Chinese, with an English summary at the top): corpus, unit selection, generation settings, detectors and frozen thresholds, hypotheses H1–H5 with decision rules, sensitivity analyses, exclusion rules, analysis order, interpretation limits |
+| `prereg_freeze_manifest.csv` | SHA-256 of every frozen file, including files that are not published here (corpus manifest, fine-tuned weights, phase prompts) |
+| `units_selected_92.csv` | The 114 qualifying units with the 92 selected units marked (Greek line ranges, selection order, inclusion probability, Butler word count) |
+| `units_nonadjacent_subset.csv`, `units_nonadjacent_subset_rule.json` | The non-adjacent subset used in a sensitivity analysis, with the full rule, ordering and kept/excluded lists |
+| `frozen_thresholds.json` | Frozen Liaozhai thresholds for the (a) frozen-value tests (zero-shot detectors, P2, and the final F1/iii models) |
+| `final_fit_summary.json` | Final Liaozhai F1 (fine-tuned RoBERTa) and iii (Hybrid) fits: training composition, hyperparameters, thresholds, weight SHA-256, reproducibility re-run |
+| `prompt_MANIFEST.csv` | SHA-256 of the generation prompts (`prompts/odyssey/` in the private project) |
+
+Not published: translation texts (raw or cleaned), the segmented corpus, and the F1/iii weights. The weights are large and were trained on copyrighted Liaozhai translations, so only their SHA-256 is given. Paths inside the preregistration refer to the private project layout.

@@ -1,0 +1,850 @@
+{
+ "file": "results_odyssey/phase2a/units_nonadjacent_subset.csv",
+ "file_sha256": "634afe83a0a5502a93afa6998d805770081aae2f62563ca393c4a3e382a739e4",
+ "input": "results_odyssey/phase2a/units_selected_92.csv (rows with selected = 1)",
+ "input_sha256": "9898ebcc5178ab3b204ac0007a15ea48ba0852cc69cc5acd1c9eb06c941313fa",
+ "original_ordering": "within each book (books 1-24 ascending), selected units sorted by (Greek start line, Greek end line) ascending; the CSV rows are in this order",
+ "adjacency_rule": "two selected units in the same book are adjacent if |end line of one - start line of the other| <= 1 (frozen Greek line ranges only; no content judgement)",
+ "greedy_rule": "walk the sorted list; keep a unit unless it is adjacent to an already kept unit",
+ "tie_handling": "the greedy walk is deterministic (no ties can arise: start lines within a book are distinct); it returns the admissible solution that contains the unit with the smallest start line, as preregistered (\"if not unique, take the solution with the smallest start line\"); no alternative solutions are enumerated",
+ "code": "scripts/odyssey_p2a.py: nonadjacent_subset()",
+ "code_commit": "bc368dd (function and CSV first committed; unchanged since)",
+ "code_sha256_now": "672e6947c5f39fdfa65758e830c5677b26cf01486ddb95087fb21a884f1d0b88",
+ "recomputed_equal_to_frozen": true,
+ "n_kept": 55,
+ "n_excluded": 37,
+ "kept": [
+  "od01_01",
+  "od01_03",
+  "od02_02",
+  "od02_04",
+  "od03_01",
+  "od03_03",
+  "od04_01",
+  "od04_05",
+  "od04_07",
+  "od05_01",
+  "od05_03",
+  "od05_05",
+  "od06_01",
+  "od06_03",
+  "od07_01",
+  "od07_03",
+  "od08_01",
+  "od08_03",
+  "od08_05",
+  "od09_01",
+  "od09_03",
+  "od09_05",
+  "od10_01",
+  "od10_03",
+  "od11_03",
+  "od11_05",
+  "od12_01",
+  "od12_03",
+  "od13_01",
+  "od13_03",
+  "od14_02",
+  "od14_04",
+  "od15_01",
+  "od15_04",
+  "od15_06",
+  "od16_02",
+  "od16_04",
+  "od17_01",
+  "od17_05",
+  "od18_01",
+  "od18_03",
+  "od18_05",
+  "od19_03",
+  "od19_05",
+  "od20_01",
+  "od20_03",
+  "od21_01",
+  "od21_03",
+  "od22_01",
+  "od22_03",
+  "od23_02",
+  "od23_04",
+  "od24_01",
+  "od24_03",
+  "od24_05"
+ ],
+ "excluded": [
+  "od01_02",
+  "od01_04",
+  "od02_03",
+  "od02_05",
+  "od03_02",
+  "od03_04",
+  "od04_02",
+  "od05_04",
+  "od06_02",
+  "od07_02",
+  "od08_04",
+  "od09_06",
+  "od10_02",
+  "od10_04",
+  "od11_04",
+  "od11_06",
+  "od12_02",
+  "od12_04",
+  "od13_02",
+  "od13_04",
+  "od14_03",
+  "od14_05",
+  "od15_05",
+  "od16_03",
+  "od16_05",
+  "od17_02",
+  "od17_06",
+  "od18_02",
+  "od19_04",
+  "od19_06",
+  "od20_04",
+  "od21_02",
+  "od21_04",
+  "od22_02",
+  "od22_04",
+  "od23_03",
+  "od24_04"
+ ],
+ "ordering": [
+  {
+   "order": 1,
+   "unit_id": "od01_01",
+   "book": 1,
+   "greek_lines": "1-124",
+   "kept": 1,
+   "adjacent_to": "od01_02"
+  },
+  {
+   "order": 2,
+   "unit_id": "od01_02",
+   "book": 1,
+   "greek_lines": "125-229",
+   "kept": 0,
+   "adjacent_to": "od01_01;od01_03"
+  },
+  {
+   "order": 3,
+   "unit_id": "od01_03",
+   "book": 1,
+   "greek_lines": "230-324",
+   "kept": 1,
+   "adjacent_to": "od01_02;od01_04"
+  },
+  {
+   "order": 4,
+   "unit_id": "od01_04",
+   "book": 1,
+   "greek_lines": "325-444",
+   "kept": 0,
+   "adjacent_to": "od01_03"
+  },
+  {
+   "order": 5,
+   "unit_id": "od02_02",
+   "book": 2,
+   "greek_lines": "84-176",
+   "kept": 1,
+   "adjacent_to": "od02_03"
+  },
+  {
+   "order": 6,
+   "unit_id": "od02_03",
+   "book": 2,
+   "greek_lines": "177-266",
+   "kept": 0,
+   "adjacent_to": "od02_02;od02_04"
+  },
+  {
+   "order": 7,
+   "unit_id": "od02_04",
+   "book": 2,
+   "greek_lines": "267-360",
+   "kept": 1,
+   "adjacent_to": "od02_03;od02_05"
+  },
+  {
+   "order": 8,
+   "unit_id": "od02_05",
+   "book": 2,
+   "greek_lines": "361-434",
+   "kept": 0,
+   "adjacent_to": "od02_04"
+  },
+  {
+   "order": 9,
+   "unit_id": "od03_01",
+   "book": 3,
+   "greek_lines": "1-101",
+   "kept": 1,
+   "adjacent_to": "od03_02"
+  },
+  {
+   "order": 10,
+   "unit_id": "od03_02",
+   "book": 3,
+   "greek_lines": "102-228",
+   "kept": 0,
+   "adjacent_to": "od03_01;od03_03"
+  },
+  {
+   "order": 11,
+   "unit_id": "od03_03",
+   "book": 3,
+   "greek_lines": "229-328",
+   "kept": 1,
+   "adjacent_to": "od03_02;od03_04"
+  },
+  {
+   "order": 12,
+   "unit_id": "od03_04",
+   "book": 3,
+   "greek_lines": "329-497",
+   "kept": 0,
+   "adjacent_to": "od03_03"
+  },
+  {
+   "order": 13,
+   "unit_id": "od04_01",
+   "book": 4,
+   "greek_lines": "1-99",
+   "kept": 1,
+   "adjacent_to": "od04_02"
+  },
+  {
+   "order": 14,
+   "unit_id": "od04_02",
+   "book": 4,
+   "greek_lines": "100-218",
+   "kept": 0,
+   "adjacent_to": "od04_01"
+  },
+  {
+   "order": 15,
+   "unit_id": "od04_05",
+   "book": 4,
+   "greek_lines": "435-553",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 16,
+   "unit_id": "od04_07",
+   "book": 4,
+   "greek_lines": "675-847",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 17,
+   "unit_id": "od05_01",
+   "book": 5,
+   "greek_lines": "1-91",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 18,
+   "unit_id": "od05_03",
+   "book": 5,
+   "greek_lines": "192-312",
+   "kept": 1,
+   "adjacent_to": "od05_04"
+  },
+  {
+   "order": 19,
+   "unit_id": "od05_04",
+   "book": 5,
+   "greek_lines": "313-407",
+   "kept": 0,
+   "adjacent_to": "od05_03;od05_05"
+  },
+  {
+   "order": 20,
+   "unit_id": "od05_05",
+   "book": 5,
+   "greek_lines": "408-493",
+   "kept": 1,
+   "adjacent_to": "od05_04"
+  },
+  {
+   "order": 21,
+   "unit_id": "od06_01",
+   "book": 6,
+   "greek_lines": "1-84",
+   "kept": 1,
+   "adjacent_to": "od06_02"
+  },
+  {
+   "order": 22,
+   "unit_id": "od06_02",
+   "book": 6,
+   "greek_lines": "85-210",
+   "kept": 0,
+   "adjacent_to": "od06_01;od06_03"
+  },
+  {
+   "order": 23,
+   "unit_id": "od06_03",
+   "book": 6,
+   "greek_lines": "211-331",
+   "kept": 1,
+   "adjacent_to": "od06_02"
+  },
+  {
+   "order": 24,
+   "unit_id": "od07_01",
+   "book": 7,
+   "greek_lines": "1-106",
+   "kept": 1,
+   "adjacent_to": "od07_02"
+  },
+  {
+   "order": 25,
+   "unit_id": "od07_02",
+   "book": 7,
+   "greek_lines": "107-197",
+   "kept": 0,
+   "adjacent_to": "od07_01;od07_03"
+  },
+  {
+   "order": 26,
+   "unit_id": "od07_03",
+   "book": 7,
+   "greek_lines": "198-347",
+   "kept": 1,
+   "adjacent_to": "od07_02"
+  },
+  {
+   "order": 27,
+   "unit_id": "od08_01",
+   "book": 8,
+   "greek_lines": "1-82",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 28,
+   "unit_id": "od08_03",
+   "book": 8,
+   "greek_lines": "199-294",
+   "kept": 1,
+   "adjacent_to": "od08_04"
+  },
+  {
+   "order": 29,
+   "unit_id": "od08_04",
+   "book": 8,
+   "greek_lines": "295-432",
+   "kept": 0,
+   "adjacent_to": "od08_03;od08_05"
+  },
+  {
+   "order": 30,
+   "unit_id": "od08_05",
+   "book": 8,
+   "greek_lines": "433-520",
+   "kept": 1,
+   "adjacent_to": "od08_04"
+  },
+  {
+   "order": 31,
+   "unit_id": "od09_01",
+   "book": 9,
+   "greek_lines": "1-81",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 32,
+   "unit_id": "od09_03",
+   "book": 9,
+   "greek_lines": "161-280",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 33,
+   "unit_id": "od09_05",
+   "book": 9,
+   "greek_lines": "360-460",
+   "kept": 1,
+   "adjacent_to": "od09_06"
+  },
+  {
+   "order": 34,
+   "unit_id": "od09_06",
+   "book": 9,
+   "greek_lines": "461-566",
+   "kept": 0,
+   "adjacent_to": "od09_05"
+  },
+  {
+   "order": 35,
+   "unit_id": "od10_01",
+   "book": 10,
+   "greek_lines": "1-86",
+   "kept": 1,
+   "adjacent_to": "od10_02"
+  },
+  {
+   "order": 36,
+   "unit_id": "od10_02",
+   "book": 10,
+   "greek_lines": "87-177",
+   "kept": 0,
+   "adjacent_to": "od10_01;od10_03"
+  },
+  {
+   "order": 37,
+   "unit_id": "od10_03",
+   "book": 10,
+   "greek_lines": "178-260",
+   "kept": 1,
+   "adjacent_to": "od10_02;od10_04"
+  },
+  {
+   "order": 38,
+   "unit_id": "od10_04",
+   "book": 10,
+   "greek_lines": "261-344",
+   "kept": 0,
+   "adjacent_to": "od10_03"
+  },
+  {
+   "order": 39,
+   "unit_id": "od11_03",
+   "book": 11,
+   "greek_lines": "180-270",
+   "kept": 1,
+   "adjacent_to": "od11_04"
+  },
+  {
+   "order": 40,
+   "unit_id": "od11_04",
+   "book": 11,
+   "greek_lines": "271-360",
+   "kept": 0,
+   "adjacent_to": "od11_03;od11_05"
+  },
+  {
+   "order": 41,
+   "unit_id": "od11_05",
+   "book": 11,
+   "greek_lines": "361-485",
+   "kept": 1,
+   "adjacent_to": "od11_04;od11_06"
+  },
+  {
+   "order": 42,
+   "unit_id": "od11_06",
+   "book": 11,
+   "greek_lines": "486-640",
+   "kept": 0,
+   "adjacent_to": "od11_05"
+  },
+  {
+   "order": 43,
+   "unit_id": "od12_01",
+   "book": 12,
+   "greek_lines": "1-110",
+   "kept": 1,
+   "adjacent_to": "od12_02"
+  },
+  {
+   "order": 44,
+   "unit_id": "od12_02",
+   "book": 12,
+   "greek_lines": "111-191",
+   "kept": 0,
+   "adjacent_to": "od12_01;od12_03"
+  },
+  {
+   "order": 45,
+   "unit_id": "od12_03",
+   "book": 12,
+   "greek_lines": "192-276",
+   "kept": 1,
+   "adjacent_to": "od12_02;od12_04"
+  },
+  {
+   "order": 46,
+   "unit_id": "od12_04",
+   "book": 12,
+   "greek_lines": "277-363",
+   "kept": 0,
+   "adjacent_to": "od12_03"
+  },
+  {
+   "order": 47,
+   "unit_id": "od13_01",
+   "book": 13,
+   "greek_lines": "1-92",
+   "kept": 1,
+   "adjacent_to": "od13_02"
+  },
+  {
+   "order": 48,
+   "unit_id": "od13_02",
+   "book": 13,
+   "greek_lines": "93-183",
+   "kept": 0,
+   "adjacent_to": "od13_01;od13_03"
+  },
+  {
+   "order": 49,
+   "unit_id": "od13_03",
+   "book": 13,
+   "greek_lines": "184-286",
+   "kept": 1,
+   "adjacent_to": "od13_02;od13_04"
+  },
+  {
+   "order": 50,
+   "unit_id": "od13_04",
+   "book": 13,
+   "greek_lines": "287-440",
+   "kept": 0,
+   "adjacent_to": "od13_03"
+  },
+  {
+   "order": 51,
+   "unit_id": "od14_02",
+   "book": 14,
+   "greek_lines": "109-190",
+   "kept": 1,
+   "adjacent_to": "od14_03"
+  },
+  {
+   "order": 52,
+   "unit_id": "od14_03",
+   "book": 14,
+   "greek_lines": "191-284",
+   "kept": 0,
+   "adjacent_to": "od14_02;od14_04"
+  },
+  {
+   "order": 53,
+   "unit_id": "od14_04",
+   "book": 14,
+   "greek_lines": "285-400",
+   "kept": 1,
+   "adjacent_to": "od14_03;od14_05"
+  },
+  {
+   "order": 54,
+   "unit_id": "od14_05",
+   "book": 14,
+   "greek_lines": "401-533",
+   "kept": 0,
+   "adjacent_to": "od14_04"
+  },
+  {
+   "order": 55,
+   "unit_id": "od15_01",
+   "book": 15,
+   "greek_lines": "1-91",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 56,
+   "unit_id": "od15_04",
+   "book": 15,
+   "greek_lines": "301-379",
+   "kept": 1,
+   "adjacent_to": "od15_05"
+  },
+  {
+   "order": 57,
+   "unit_id": "od15_05",
+   "book": 15,
+   "greek_lines": "380-492",
+   "kept": 0,
+   "adjacent_to": "od15_04;od15_06"
+  },
+  {
+   "order": 58,
+   "unit_id": "od15_06",
+   "book": 15,
+   "greek_lines": "493-557",
+   "kept": 1,
+   "adjacent_to": "od15_05"
+  },
+  {
+   "order": 59,
+   "unit_id": "od16_02",
+   "book": 16,
+   "greek_lines": "90-185",
+   "kept": 1,
+   "adjacent_to": "od16_03"
+  },
+  {
+   "order": 60,
+   "unit_id": "od16_03",
+   "book": 16,
+   "greek_lines": "186-307",
+   "kept": 0,
+   "adjacent_to": "od16_02;od16_04"
+  },
+  {
+   "order": 61,
+   "unit_id": "od16_04",
+   "book": 16,
+   "greek_lines": "308-392",
+   "kept": 1,
+   "adjacent_to": "od16_03;od16_05"
+  },
+  {
+   "order": 62,
+   "unit_id": "od16_05",
+   "book": 16,
+   "greek_lines": "393-481",
+   "kept": 0,
+   "adjacent_to": "od16_04"
+  },
+  {
+   "order": 63,
+   "unit_id": "od17_01",
+   "book": 17,
+   "greek_lines": "1-119",
+   "kept": 1,
+   "adjacent_to": "od17_02"
+  },
+  {
+   "order": 64,
+   "unit_id": "od17_02",
+   "book": 17,
+   "greek_lines": "120-203",
+   "kept": 0,
+   "adjacent_to": "od17_01"
+  },
+  {
+   "order": 65,
+   "unit_id": "od17_05",
+   "book": 17,
+   "greek_lines": "380-461",
+   "kept": 1,
+   "adjacent_to": "od17_06"
+  },
+  {
+   "order": 66,
+   "unit_id": "od17_06",
+   "book": 17,
+   "greek_lines": "462-606",
+   "kept": 0,
+   "adjacent_to": "od17_05"
+  },
+  {
+   "order": 67,
+   "unit_id": "od18_01",
+   "book": 18,
+   "greek_lines": "1-87",
+   "kept": 1,
+   "adjacent_to": "od18_02"
+  },
+  {
+   "order": 68,
+   "unit_id": "od18_02",
+   "book": 18,
+   "greek_lines": "88-168",
+   "kept": 0,
+   "adjacent_to": "od18_01;od18_03"
+  },
+  {
+   "order": 69,
+   "unit_id": "od18_03",
+   "book": 18,
+   "greek_lines": "169-249",
+   "kept": 1,
+   "adjacent_to": "od18_02"
+  },
+  {
+   "order": 70,
+   "unit_id": "od18_05",
+   "book": 18,
+   "greek_lines": "337-428",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 71,
+   "unit_id": "od19_03",
+   "book": 19,
+   "greek_lines": "190-276",
+   "kept": 1,
+   "adjacent_to": "od19_04"
+  },
+  {
+   "order": 72,
+   "unit_id": "od19_04",
+   "book": 19,
+   "greek_lines": "277-404",
+   "kept": 0,
+   "adjacent_to": "od19_03;od19_05"
+  },
+  {
+   "order": 73,
+   "unit_id": "od19_05",
+   "book": 19,
+   "greek_lines": "405-498",
+   "kept": 1,
+   "adjacent_to": "od19_04;od19_06"
+  },
+  {
+   "order": 74,
+   "unit_id": "od19_06",
+   "book": 19,
+   "greek_lines": "499-604",
+   "kept": 0,
+   "adjacent_to": "od19_05"
+  },
+  {
+   "order": 75,
+   "unit_id": "od20_01",
+   "book": 20,
+   "greek_lines": "1-90",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 76,
+   "unit_id": "od20_03",
+   "book": 20,
+   "greek_lines": "183-298",
+   "kept": 1,
+   "adjacent_to": "od20_04"
+  },
+  {
+   "order": 77,
+   "unit_id": "od20_04",
+   "book": 20,
+   "greek_lines": "299-394",
+   "kept": 0,
+   "adjacent_to": "od20_03"
+  },
+  {
+   "order": 78,
+   "unit_id": "od21_01",
+   "book": 21,
+   "greek_lines": "1-117",
+   "kept": 1,
+   "adjacent_to": "od21_02"
+  },
+  {
+   "order": 79,
+   "unit_id": "od21_02",
+   "book": 21,
+   "greek_lines": "118-204",
+   "kept": 0,
+   "adjacent_to": "od21_01;od21_03"
+  },
+  {
+   "order": 80,
+   "unit_id": "od21_03",
+   "book": 21,
+   "greek_lines": "205-310",
+   "kept": 1,
+   "adjacent_to": "od21_02;od21_04"
+  },
+  {
+   "order": 81,
+   "unit_id": "od21_04",
+   "book": 21,
+   "greek_lines": "311-434",
+   "kept": 0,
+   "adjacent_to": "od21_03"
+  },
+  {
+   "order": 82,
+   "unit_id": "od22_01",
+   "book": 22,
+   "greek_lines": "1-125",
+   "kept": 1,
+   "adjacent_to": "od22_02"
+  },
+  {
+   "order": 83,
+   "unit_id": "od22_02",
+   "book": 22,
+   "greek_lines": "126-254",
+   "kept": 0,
+   "adjacent_to": "od22_01;od22_03"
+  },
+  {
+   "order": 84,
+   "unit_id": "od22_03",
+   "book": 22,
+   "greek_lines": "255-377",
+   "kept": 1,
+   "adjacent_to": "od22_02;od22_04"
+  },
+  {
+   "order": 85,
+   "unit_id": "od22_04",
+   "book": 22,
+   "greek_lines": "378-501",
+   "kept": 0,
+   "adjacent_to": "od22_03"
+  },
+  {
+   "order": 86,
+   "unit_id": "od23_02",
+   "book": 23,
+   "greek_lines": "85-180",
+   "kept": 1,
+   "adjacent_to": "od23_03"
+  },
+  {
+   "order": 87,
+   "unit_id": "od23_03",
+   "book": 23,
+   "greek_lines": "181-262",
+   "kept": 0,
+   "adjacent_to": "od23_02;od23_04"
+  },
+  {
+   "order": 88,
+   "unit_id": "od23_04",
+   "book": 23,
+   "greek_lines": "263-372",
+   "kept": 1,
+   "adjacent_to": "od23_03"
+  },
+  {
+   "order": 89,
+   "unit_id": "od24_01",
+   "book": 24,
+   "greek_lines": "1-137",
+   "kept": 1,
+   "adjacent_to": ""
+  },
+  {
+   "order": 90,
+   "unit_id": "od24_03",
+   "book": 24,
+   "greek_lines": "232-326",
+   "kept": 1,
+   "adjacent_to": "od24_04"
+  },
+  {
+   "order": 91,
+   "unit_id": "od24_04",
+   "book": 24,
+   "greek_lines": "327-449",
+   "kept": 0,
+   "adjacent_to": "od24_03;od24_05"
+  },
+  {
+   "order": 92,
+   "unit_id": "od24_05",
+   "book": 24,
+   "greek_lines": "450-548",
+   "kept": 1,
+   "adjacent_to": "od24_04"
+  }
+ ]
+}

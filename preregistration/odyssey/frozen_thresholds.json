@@ -1,0 +1,169 @@
+{
+ "created": "2026-12-06T01:59:29+0800",
+ "env": {
+  "python": "3.9.6",
+  "torch": "2.8.0",
+  "transformers": "4.57.6",
+  "sklearn": "1.6.1",
+  "numpy": "1.26.4",
+  "git_head": "67b051e1750238554c5639e6ef5844e2d2f0370b"
+ },
+ "code_sha256": {
+  "scripts/explore_v2.py": "c9dba5f8682b13b803998b676e22a58a2f99d2aecce6b5bd3bac1fed51ba6748",
+  "scripts/explore_v4.py": "2cb292e659b25b88978d7f5631e6f9c0b2d3ca278c798f9ba9b38db8e57f7982",
+  "scripts/explore_v5.py": "2076217a50d8638d5a38b3f2cfe0d387cb0a8f6a1df209ecc880eb51ae95f2a8",
+  "scripts/explore_v6.py": "e01f02fedbf558bacbce248507fd1360f7ba8e88c8d27414444cb79c6c776e79",
+  "scripts/explore_v6c.py": "3e95d2f6d50d7bcb3ff580563006a52f14c308459c9b9145bcb43f2efed9158a",
+  "scripts/explore_v7.py": "23aa6f5d80666e1fc4d682417e17a35fa4c1dc4d7dd20acc19e0b725bf7bc282",
+  "scripts/features.py": "96fee105fe770e9316c68eda8fe074927c3d4813f811b37a6bacf33b8e42b76f",
+  "scripts/analysis.py": "57f5de3055eb93698c310a3a9f1609a8fffe933d7bb2d9594a2a075bfe8d4916"
+ },
+ "thresholds": {
+  "Z1a": {
+   "rule": "tau = 5th percentile (numpy linear interpolation) of f over all 100 Liaozhai human texts (Zhang 35, Mair 16, Minford 27, Giles 22); text flagged machine if f < tau",
+   "tau": 2.346782434246442,
+   "n_human": 100,
+   "liaozhai_human_false_alarm": 0.05,
+   "per_translator_false_alarm": {
+    "Zhang": 0.14285714285714285,
+    "Mair": 0.0,
+    "Minford": 0.0,
+    "Giles": 0.0
+   },
+   "source": "results_v5/z12_scores.csv",
+   "direction": "prespecified (larger f = more human); not re-estimated on the Odyssey"
+  },
+  "Z1b": {
+   "rule": "tau = 5th percentile (numpy linear interpolation) of f over all 100 Liaozhai human texts (Zhang 35, Mair 16, Minford 27, Giles 22); text flagged machine if f < tau",
+   "tau": 1.1167611698679065,
+   "n_human": 100,
+   "liaozhai_human_false_alarm": 0.05,
+   "per_translator_false_alarm": {
+    "Zhang": 0.14285714285714285,
+    "Mair": 0.0,
+    "Minford": 0.0,
+    "Giles": 0.0
+   },
+   "source": "results_v5/z12_scores.csv",
+   "direction": "prespecified (larger f = more human); not re-estimated on the Odyssey"
+  },
+  "Z2": {
+   "rule": "tau = 5th percentile (numpy linear interpolation) of f over all 100 Liaozhai human texts (Zhang 35, Mair 16, Minford 27, Giles 22); text flagged machine if f < tau",
+   "tau": -0.046114629636236595,
+   "n_human": 100,
+   "liaozhai_human_false_alarm": 0.05,
+   "per_translator_false_alarm": {
+    "Zhang": 0.05714285714285714,
+    "Mair": 0.0,
+    "Minford": 0.1111111111111111,
+    "Giles": 0.0
+   },
+   "source": "results_v5/z12_scores.csv",
+   "direction": "prespecified (larger f = more human); not re-estimated on the Odyssey"
+  },
+  "Z3": {
+   "rule": "tau = 5th percentile (numpy linear interpolation) of f over all 100 Liaozhai human texts (Zhang 35, Mair 16, Minford 27, Giles 22); text flagged machine if f < tau",
+   "tau": 0.9947214946962664,
+   "n_human": 100,
+   "liaozhai_human_false_alarm": 0.05,
+   "per_translator_false_alarm": {
+    "Zhang": 0.05714285714285714,
+    "Mair": 0.0,
+    "Minford": 0.1111111111111111,
+    "Giles": 0.0
+   },
+   "source": "results_v6/cache/z3_binoculars_by_sha.json",
+   "direction": "prespecified (larger f = more human); not re-estimated on the Odyssey"
+  },
+  "P2": {
+   "rule": "tau = 5th percentile (numpy linear interpolation) of f over all 100 Liaozhai human texts (Zhang 35, Mair 16, Minford 27, Giles 22); text flagged machine if f < tau",
+   "tau": 0.9172872526901678,
+   "n_human": 100,
+   "liaozhai_human_false_alarm": 0.05,
+   "per_translator_false_alarm": {
+    "Zhang": 0.08571428571428572,
+    "Mair": 0.0625,
+    "Minford": 0.037037037037037035,
+    "Giles": 0.0
+   },
+   "source": "results_v5/p2_scores.csv",
+   "direction": "prespecified (larger f = more human); not re-estimated on the Odyssey"
+  },
+  "F1": {
+   "status": "FROZEN (phase 2A final, 2026-12-06): final Liaozhai fit on all Liaozhai data (100 human + 1,290 S1-S5 MT), CPU, seed 20261124; before any Odyssey scoring",
+   "primary_rule": "ii_train_human_p95",
+   "tau_p_machine_primary": 0.007950042410657422,
+   "tau_f_primary": 0.9920499575893426,
+   "tau_p_machine_default": 0.5,
+   "flag_rule": "text flagged machine if p_machine > tau_p_machine (f = 1 - p_machine < tau_f)",
+   "in_sample": {
+    "i_default_0.5": {
+     "in_sample_human_flagged": 0.0,
+     "in_sample_machine_flagged": 1.0,
+     "in_sample_human_flagged_by_translator": {
+      "Giles": 0.0,
+      "Mair": 0.0,
+      "Minford": 0.0,
+      "Zhang": 0.0
+     }
+    },
+    "ii_train_human_p95": {
+     "in_sample_human_flagged": 0.05,
+     "in_sample_machine_flagged": 1.0,
+     "in_sample_human_flagged_by_translator": {
+      "Giles": 0.13636363636363635,
+      "Mair": 0.0625,
+      "Minford": 0.037037037037037035,
+      "Zhang": 0.0
+     }
+    }
+   },
+   "weights": "results_odyssey/frozen/final_fit/weights/f1_A/model.safetensors",
+   "weights_sha256": "407e759a765874f6e272b244f04b36f53ac8104a181310576406c05dfd8f6bfb",
+   "source": "results_odyssey/frozen/final_fit/final_fit_summary.json",
+   "previous_liaozhai_rules": [
+    "default p_machine > 0.5",
+    "training-human 95th percentile of p_machine (v6)",
+    "nested out-of-sample calibration (v7 C2)"
+   ]
+  },
+  "iii": {
+   "status": "FROZEN (phase 2A final, 2026-12-06): final Liaozhai fit on all Liaozhai data (100 human + 1,290 S1-S5 MT), CPU, seed 20261124; before any Odyssey scoring",
+   "primary_rule": "ii_train_human_p95",
+   "tau_p_machine_primary": 0.37648667628813326,
+   "tau_f_primary": 0.6235133237118667,
+   "tau_p_machine_default": 0.5,
+   "flag_rule": "text flagged machine if p_machine > tau_p_machine (f = 1 - p_machine < tau_f)",
+   "in_sample": {
+    "i_default_0.5": {
+     "in_sample_human_flagged": 0.02,
+     "in_sample_machine_flagged": 0.9771428571428571,
+     "in_sample_human_flagged_by_translator": {
+      "Giles": 0.0,
+      "Mair": 0.0,
+      "Minford": 0.0,
+      "Zhang": 0.05714285714285714
+     }
+    },
+    "ii_train_human_p95": {
+     "in_sample_human_flagged": 0.05,
+     "in_sample_machine_flagged": 0.9904761904761905,
+     "in_sample_human_flagged_by_translator": {
+      "Giles": 0.09090909090909091,
+      "Mair": 0.0,
+      "Minford": 0.0,
+      "Zhang": 0.08571428571428572
+     }
+    }
+   },
+   "weights": "results_odyssey/frozen/final_fit/weights/iii_A.pkl",
+   "weights_sha256": "1d7623ff3f77df960a298ae3a210ee561fd3bb16a1c8ca1dcdca66f4c9a79f08",
+   "source": "results_odyssey/frozen/final_fit/final_fit_summary.json",
+   "previous_liaozhai_rules": [
+    "default P(human) < 0.5 flagged machine"
+   ]
+  }
+ },
+ "note": "Category (a) = frozen values (these numbers, unchanged, applied to the Odyssey). Category (b) = frozen procedure (same rules, recomputed inside the Odyssey). See repro/ODYSSEY_PREREGISTRATION_DRAFT.md Section 4.",
+ "final_fit_added": "2026-12-06 (phase 2A final); zero-shot and P2 entries unchanged"
+}
