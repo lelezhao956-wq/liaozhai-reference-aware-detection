@@ -1,0 +1,15 @@
+{
+ "applies_to": "every text scored by the frozen algorithm A in the B v2 main analysis (human, GPT, DeepSeek, Qwen)",
+ "rule": "replace double-quote variants U+201C U+201D U+201E U+201F U+2033 by U+0022 and single-quote variants U+2018 U+2019 U+201A U+201B U+2032 by U+0027; nothing else changed",
+ "reason": "quote style differs by digitisation source (decision 19); frozen_A.json itself is unchanged",
+ "plan": "repro/PAPER2_B_V2_PLAN.md section 0",
+ "texts_changed": {
+  "Zhang": "35/35",
+  "Mair": "8/16",
+  "Minford": "26/27",
+  "Giles": "0/22",
+  "openai": "774/774",
+  "deepseek": "968/1032",
+  "qwen": "0/247"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "plan": "repro/PAPER2_STEP3_PLAN.md section 1.4",
+ "score": "frozen A (r3_d3) on quote-normalised input; higher = more human",
+ "B1": {
+  "rule": "threshold = min of the A scores of n calibration texts of the target translator; text flagged machine if score < threshold",
+  "n": [
+   3,
+   5,
+   10
+  ],
+  "draws_per_translator_and_n": 1000,
+  "seed": 20261208,
+  "rng": "numpy.random.default_rng(20261208), one generator, translators in order butcher_lang, butler, murray, kline, johnston, palmer; n in order 3, 5, 10",
+  "volume_grouping": "permute the 24 volumes; add volumes in that order to a calibration pool until it holds >= n texts of the translator; draw n calibration texts from the pool; test = the translator's texts of all other volumes + all GPT/DeepSeek/Qwen texts of the units of those volumes",
+  "guarantee": "marginal P(test human text flagged) <= 1/(n+1) if calibration and test human texts of the translator are exchangeable (approximate under volume grouping)",
+  "verdict": "holds on the independent work if, at n = 10, mean over the 5 main translators of the mean human FPR <= 1/11 + 0.02 AND mean over the 5 translators of the mean Qwen detection rate >= 0.80"
+ },
+ "B4": {
+  "centre": "B1 threshold at n = 10 (same draws)",
+  "width": "w = 0.5 x IQR of the training translators' human scores (the other 4 main translators, texts in the same draw's calibration-volume pool)",
+  "decision": "score < centre - w/2 -> machine; score > centre + w/2 -> human; otherwise review",
+  "source": "frozen B v2 definition (repro/PAPER2_B_V2_PLAN.md)",
+  "verdict": "valid if for all 5 translators: coverage >= 0.80 (human, and GPT+DeepSeek, separately); decided-text human FPR mean <= 0.05; decided-text GPT and DeepSeek detection means >= 0.80; Qwen reported only"
+ },
+ "B0_transfer": {
+  "threshold": "5th percentile of the 100 Liaozhai human score_norm values (results_paper2/step2/B_v2_scores.csv)",
+  "use": "applied unchanged to the Odyssey; reported only"
+ }
+}

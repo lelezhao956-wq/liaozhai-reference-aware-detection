@@ -1,0 +1,33 @@
+{
+ "computed_myt": "2026-12-08 18:18",
+ "private_commit_parent": "38c47719bbd87de2a5a5cf14ab091d360d63c572",
+ "sha256": {
+  "scripts/paper2_step3_odyssey.py": "627a7272bab5e9ddfb48fca4dbdb6c018a2e9eb54624f1922639a3ba0625a568",
+  "scripts/paper2_step3.sh": "f7f9b64d5ffb020fa758ad80306a123f7552b7c6bffec743f2148a4e438cd707",
+  "scripts/paper2_odyssey_qwen_run.py": "b16c0d4f3029b382690318f50d036c21bcd84a4f0d119cdcb8118b43efe16a57",
+  "scripts/odyssey_score.py": "51e309502d1e3f78943c3f2b04dbe4ca1c74f9b6ba6632d90d0062e463bd236b",
+  "scripts/odyssey_analysis.py": "5dad61e82940c515e078cbb9c5ef815eb3b47fdb95ac336367cbe90f03c4449b",
+  "scripts/odyssey_p2a.py": "672e6947c5f39fdfa65758e830c5677b26cf01486ddb95087fb21a884f1d0b88",
+  "scripts/odyssey_p2b.py": "0d26d154e87e84d7f1ba59371299c019034dfec66a2c71debd5a9d44fab4ce8a",
+  "scripts/common.py": "0d1123f910f5d6ef6ec0400cd5399ee06c2b5f1fd4d9caa05b309ed40c7dbbbc",
+  "scripts/paper2_step2_crossmodel.py": "d365a3b501beb3120af7967817a80d54f7dec9938f2dbc2bb101cfe54aaae93c",
+  "scripts/paper2_step2_B_v2.py": "2de78c5984a96bcc5c73112ab97a7669b4762956bf5092b628c5ca48d7230ab6",
+  "scripts/paper2_A_premise.py": "7b7b2cab4f6360ae6290ee37521714982b56d5f4dc1e2fc68072c38f863ddbc9",
+  "scripts/paper2_step3_baseline.py": "cf4451a0de51a4255e07e807b18d0f9f5dc1a4f7f7b06d81f2b12987d2d2c24d",
+  "config/paper2_odyssey_qwen.yaml": "345675e197488268365a887d0fe72881488ea100e3d9df07eee0f8819b26feee",
+  "config/paper2_qwen.yaml": "f344b2de8f4f18e767fc4ae6b62bb371dc870a19a69e93b2e1fd35d986c2925f",
+  "config/odyssey.yaml": "75b0b4b511475f0b35a049d1270edba3ecaf6841eb3cd06ad8a92b6260108043",
+  "prompts/odyssey/MANIFEST.csv": "4aa07d2d52275dfd37e04e4966668ebfab71a3085dd89fea3004510bd7c6db06",
+  "prompts/paper2_baselines/DNA_continue.txt": "89bc1265a591fe1a902caf4341b63ed5af896c63c669c44a53877335ae2421f9",
+  "prompts/paper2_baselines/RAIDAR_polish.txt": "dbc9641a2bd2ecf81c1f60f67d6b7c770192f2e4ce1bb3fe59ccc914c00407d6",
+  "results_paper2/step2/frozen_A.json": "69f80d5ec7639cc9ecd542fc941536e42192b09998076f2080bfdebefcce2f97",
+  "results_paper2/step2/frozen_A_input_normalisation.json": "58fcd2f8c29c996db5ff2bd46af1fb78d8e8dad02293d9ea2040635a360d2dff",
+  "results_paper2/step3/baseline/subset.csv": "764cb3c4769a1d8b31b0330f9c7e1d7acc63800d8bb6eb56cb7568ebe61b1da7",
+  "outputs_paper2_odyssey_qwen/MANIFEST.csv": "105e6934574b6af6e07be7627ca9512cb3ebe0e31b6e17290a79f79d3199fe59",
+  "outputs_odyssey_v1.0/MANIFEST.csv": "36530680f0a6af7f204dbfde7fcc38f4d8e589dc115014af34fa2b88eb94dd55",
+  "repro/PAPER2_STEP3_PLAN.md": "6aada291a6c351346dd75db3311b08718d14c3193a773e02a2af23109fb0cf2f",
+  "results_paper2/step3/B_definitions_odyssey.json": "f37c6fbb0844a5f1a8df9cbfc9dd403565774d0a3a7bd1ccc2427638f2035309",
+  "scripts/explore_v5.py": "2076217a50d8638d5a38b3f2cfe0d387cb0a8f6a1df209ecc880eb51ae95f2a8",
+  "scripts/explore_v2.py": "c9dba5f8682b13b803998b676e22a58a2f99d2aecce6b5bd3bac1fed51ba6748"
+ }
+}
